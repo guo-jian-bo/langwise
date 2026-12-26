@@ -1,0 +1,2792 @@
+[
+    
+    {
+        "uid": 1016,
+        "type": "SPEAKING_ASSESSMENT",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "apple",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/1CQ64hvvUSLFgORJUCcUjrY5d7L5jM6Ryxt2HEFFVAkYLkyc.mp3?auth_key=1739184300-7jz41019wzhs-0-e4d3b5ca75e350b9c8b2386568bebb60",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-17zfhth07csb-0-5251fe9980b72b91e117c64d1987dfb3"
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE_TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": true
+        }
+    },
+    {
+        "uid": 1016,
+        "type": "SPEAKING_ASSESSMENT",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "The boy is eating an apple.",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/1CQ64hvvUSLFgORJUCcUjrY5d7L5jM6Ryxt2HEFFVAkYLkyc.mp3?auth_key=1739184300-7jz41019wzhs-0-e4d3b5ca75e350b9c8b2386568bebb60",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-17zfhth07csb-0-5251fe9980b72b91e117c64d1987dfb3"
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": true
+        }
+    },
+    {
+        "uid": 1016,
+        "type": "WORD_BUILDER",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "apple",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/1CQ64hvvUSLFgORJUCcUjrY5d7L5jM6Ryxt2HEFFVAkYLkyc.mp3?auth_key=1739184300-7jz41019wzhs-0-e4d3b5ca75e350b9c8b2386568bebb60",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-17zfhth07csb-0-5251fe9980b72b91e117c64d1987dfb3"
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE_TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": true
+        }
+    },
+    {
+        "uid": 1016,
+        "type": "WORD_BUILDER",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "apple",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/1CQ64hvvUSLFgORJUCcUjrY5d7L5jM6Ryxt2HEFFVAkYLkyc.mp3?auth_key=1739184300-7jz41019wzhs-0-e4d3b5ca75e350b9c8b2386568bebb60",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-17zfhth07csb-0-5251fe9980b72b91e117c64d1987dfb3"
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE_TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": false,
+            "optionAudio": true
+        }
+    },
+    {
+        "uid": 1016,
+        "type": "WORD_BUILDER",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "apple",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/1CQ64hvvUSLFgORJUCcUjrY5d7L5jM6Ryxt2HEFFVAkYLkyc.mp3?auth_key=1739184300-7jz41019wzhs-0-e4d3b5ca75e350b9c8b2386568bebb60",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-17zfhth07csb-0-5251fe9980b72b91e117c64d1987dfb3"
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": true
+        }
+    },
+    {
+        "uid": 1016,
+        "type": "WORD_BUILDER",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "apple",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/1CQ64hvvUSLFgORJUCcUjrY5d7L5jM6Ryxt2HEFFVAkYLkyc.mp3?auth_key=1739184300-7jz41019wzhs-0-e4d3b5ca75e350b9c8b2386568bebb60",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-17zfhth07csb-0-5251fe9980b72b91e117c64d1987dfb3"
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": false,
+            "optionAudio": true
+        }
+    },
+    
+    
+
+    {
+        "uid": 10000006,
+        "type": "PAIR_MATCHING",
+        "purpose": "PRACTICE",
+        "stems": [
+            {
+                "text": "sun",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/WfoJu9wLsghnLg4xVl31uGPb0DU8cE5J5GAnMoIUQXaIfCpb.mp3?auth_key=1739184300-60raf1tercam-0-2009e2c16c62dd0552ed663f0c49efe3",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/RnPK7qhTxhLXw6TqneoxGSc83YE7QSbfB3delUFoXRWYb1gM.jpg?auth_key=1739184300-0d9b3z40kbvn-0-fa7811b720c2dc5b0cfbc82f7d0a5677"
+            },
+            {
+                "text": "moon",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/zChKqnkeW5PGKGI6kQNXsa06PCkZyGnRdMLSGYTDbbz5ucFO.mp3?auth_key=1739184300-3xeh2suqufkp-0-6e62f7f442942bde7489068b9747d346",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Ubdn8zmRmiW10A7wituFskyAN0vFKENDV3yxWtp3klYqdvHG.jpg?auth_key=1739184300-0ewnqkskdpkc-0-653c1ffad46aee22b5626bf1af77b880"
+            },
+            {
+                "text": "star",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/MQCsHipE1bwnEFhHVNf1hS9QDjvsIy8HfknWHkdhs2s450s8.mp3?auth_key=1739184300-3z48cyuphhcy-0-5554392f3fc0572c7efbde79da32168b",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/BkS448rUJUXujz7DM5ClhgRmUNMowg97URoZOrhqiflqErBq.jpg?auth_key=1739184300-g0ne7mf5tj30-0-d4c8ae4541b74e7fc8dfda63c5a8ccce"
+            }
+        ],
+        "options": [],
+        "config": {
+            "stemDisplay": "IMAGE",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": true
+        }
+    },
+    {
+        "uid": 10000006,
+        "type": "PAIR_MATCHING",
+        "purpose": "PRACTICE",
+        "stems": [
+            {
+                "text": "sun",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/WfoJu9wLsghnLg4xVl31uGPb0DU8cE5J5GAnMoIUQXaIfCpb.mp3?auth_key=1739184300-fzw3s0cxkm7u-0-0e4f93082bb39e4633a5d5ae078b7122",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/RnPK7qhTxhLXw6TqneoxGSc83YE7QSbfB3delUFoXRWYb1gM.jpg?auth_key=1739184300-4h29flel5fds-0-065d3d96e6bddce5fb49ac78cce30836"
+            },
+            {
+                "text": "moon",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/zChKqnkeW5PGKGI6kQNXsa06PCkZyGnRdMLSGYTDbbz5ucFO.mp3?auth_key=1739184300-wjquzvp8kwjh-0-68fa3ceeb9b60e6f2892e29346cc441c",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Ubdn8zmRmiW10A7wituFskyAN0vFKENDV3yxWtp3klYqdvHG.jpg?auth_key=1739184300-sp76nh7jz5ny-0-9fd3f230c7a86d117aa97c9f0bc57221"
+            },
+            {
+                "text": "star",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/MQCsHipE1bwnEFhHVNf1hS9QDjvsIy8HfknWHkdhs2s450s8.mp3?auth_key=1739184300-1qjbby471v62-0-9bb26fbe48df6258b6eb453cd0d248ab",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/BkS448rUJUXujz7DM5ClhgRmUNMowg97URoZOrhqiflqErBq.jpg?auth_key=1739184300-n6lcxyzbp6mn-0-0784d38891d58f2aa500af132195b534"
+            }
+        ],
+        "options": [],
+        "config": {
+            "stemDisplay": "IMAGE",
+            "optionDisplay": "AUDIO",
+            "stemAudio": true,
+            "optionAudio": true
+        }
+    },
+    {
+        "uid": 10000006,
+        "type": "PAIR_MATCHING",
+        "purpose": "PRACTICE",
+        "stems": [
+            {
+                "text": "sun",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/WfoJu9wLsghnLg4xVl31uGPb0DU8cE5J5GAnMoIUQXaIfCpb.mp3?auth_key=1739184300-sapjhlzk6uvg-0-aedb1164eacf9df096c240dfc3bb61df",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/RnPK7qhTxhLXw6TqneoxGSc83YE7QSbfB3delUFoXRWYb1gM.jpg?auth_key=1739184300-vf6uzkxs4cp5-0-32baf66d822f8199bb5b9cb1f92a453e"
+            },
+            {
+                "text": "moon",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/zChKqnkeW5PGKGI6kQNXsa06PCkZyGnRdMLSGYTDbbz5ucFO.mp3?auth_key=1739184300-qu4mnflw4t60-0-73c8f1b3623a8137b5cebc40c33c71af",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Ubdn8zmRmiW10A7wituFskyAN0vFKENDV3yxWtp3klYqdvHG.jpg?auth_key=1739184300-8f4zcmu7fhmc-0-3ed66b05c2b20a1b2e0c69ddc681bdf9"
+            },
+            {
+                "text": "star",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/MQCsHipE1bwnEFhHVNf1hS9QDjvsIy8HfknWHkdhs2s450s8.mp3?auth_key=1739184300-lwcypamqdzkl-0-41096d73eca6dc54782ae179ea007b82",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/BkS448rUJUXujz7DM5ClhgRmUNMowg97URoZOrhqiflqErBq.jpg?auth_key=1739184300-p0y97bmkqmt1-0-5243df44a39ddb2a9d30fd6f4ab21112"
+            }
+        ],
+        "options": [],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "AUDIO",
+            "stemAudio": true,
+            "optionAudio": true
+        }
+    },
+
+    
+    {
+        "uid": 1019,
+        "type": "SOUND_BLOCKS",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "project",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/WLCkPY594pnwsrAfsp7LaUg37yWwJ7twJPvtvYQ6cH7U34Ma.mp3?auth_key=1739184300-xv66wec886w8-0-05116675dc34c67b4c11b554dd3cba0b",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/vl3wISzPScF5OzpSGF51bHjPPX10lp5j54ajGoi5SObauEe2.jpg?auth_key=1739184300-n1g9fhew2pn3-0-4ec09be22bcac025d6d990b8ee938430"
+            }
+        ],
+        "options": [
+            {
+                "text": "pr",
+                "positions": [
+                    1,
+                    2
+                ]
+            },
+            {
+                "text": "o",
+                "positions": [
+                    3
+                ]
+            },
+            {
+                "text": "j",
+                "positions": [
+                    4
+                ]
+            },
+            {
+                "text": "ect",
+                "positions": [
+                    5,
+                    6,
+                    7
+                ]
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": false
+        }
+    },
+    {
+        "uid": 1019,
+        "type": "SOUND_BLOCKS",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "project",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/WLCkPY594pnwsrAfsp7LaUg37yWwJ7twJPvtvYQ6cH7U34Ma.mp3?auth_key=1739184300-xv66wec886w8-0-05116675dc34c67b4c11b554dd3cba0b",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/vl3wISzPScF5OzpSGF51bHjPPX10lp5j54ajGoi5SObauEe2.jpg?auth_key=1739184300-n1g9fhew2pn3-0-4ec09be22bcac025d6d990b8ee938430"
+            }
+        ],
+        "options": [
+            {
+                "text": "pr",
+                "positions": [
+                    1,
+                    2
+                ]
+            },
+            {
+                "text": "o",
+                "positions": [
+                    3
+                ]
+            },
+            {
+                "text": "j",
+                "positions": [
+                    4
+                ]
+            },
+            {
+                "text": "ect",
+                "positions": [
+                    5,
+                    6,
+                    7
+                ]
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE",
+            "optionDisplay": "TEXT",
+            "stemAudio": false,
+            "optionAudio": false
+        }
+    },
+    {
+        "uid": 1019,
+        "type": "SOUND_BLOCKS",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "project",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/WLCkPY594pnwsrAfsp7LaUg37yWwJ7twJPvtvYQ6cH7U34Ma.mp3?auth_key=1739184300-xv66wec886w8-0-05116675dc34c67b4c11b554dd3cba0b",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/vl3wISzPScF5OzpSGF51bHjPPX10lp5j54ajGoi5SObauEe2.jpg?auth_key=1739184300-n1g9fhew2pn3-0-4ec09be22bcac025d6d990b8ee938430"
+            }
+        ],
+        "options": [
+            {
+                "text": "pr",
+                "positions": [
+                    1,
+                    2
+                ]
+            },
+            {
+                "text": "o",
+                "positions": [
+                    3
+                ]
+            },
+            {
+                "text": "j",
+                "positions": [
+                    4
+                ]
+            },
+            {
+                "text": "ect",
+                "positions": [
+                    5,
+                    6,
+                    7
+                ]
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE_TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": false
+        }
+    },
+    {
+        "uid": 1019,
+        "type": "SOUND_BLOCKS",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "project",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/WLCkPY594pnwsrAfsp7LaUg37yWwJ7twJPvtvYQ6cH7U34Ma.mp3?auth_key=1739184300-xv66wec886w8-0-05116675dc34c67b4c11b554dd3cba0b",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/vl3wISzPScF5OzpSGF51bHjPPX10lp5j54ajGoi5SObauEe2.jpg?auth_key=1739184300-n1g9fhew2pn3-0-4ec09be22bcac025d6d990b8ee938430"
+            }
+        ],
+        "options": [
+            {
+                "text": "pr",
+                "positions": [
+                    1,
+                    2
+                ]
+            },
+            {
+                "text": "o",
+                "positions": [
+                    3
+                ]
+            },
+            {
+                "text": "j",
+                "positions": [
+                    4
+                ]
+            },
+            {
+                "text": "ect",
+                "positions": [
+                    5,
+                    6,
+                    7
+                ]
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE_TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": false,
+            "optionAudio": false
+        }
+    },
+    {
+        "uid": 1019,
+        "type": "SOUND_BLOCKS",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "project",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/WLCkPY594pnwsrAfsp7LaUg37yWwJ7twJPvtvYQ6cH7U34Ma.mp3?auth_key=1739184300-xv66wec886w8-0-05116675dc34c67b4c11b554dd3cba0b",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/vl3wISzPScF5OzpSGF51bHjPPX10lp5j54ajGoi5SObauEe2.jpg?auth_key=1739184300-n1g9fhew2pn3-0-4ec09be22bcac025d6d990b8ee938430"
+            }
+        ],
+        "options": [
+            {
+                "text": "pr",
+                "positions": [
+                    1,
+                    2
+                ]
+            },
+            {
+                "text": "o",
+                "positions": [
+                    3
+                ]
+            },
+            {
+                "text": "j",
+                "positions": [
+                    4
+                ]
+            },
+            {
+                "text": "ect",
+                "positions": [
+                    5,
+                    6,
+                    7
+                ]
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": false
+        }
+    },
+    {
+        "uid": 1019,
+        "type": "SOUND_BLOCKS",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "project",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/WLCkPY594pnwsrAfsp7LaUg37yWwJ7twJPvtvYQ6cH7U34Ma.mp3?auth_key=1739184300-xv66wec886w8-0-05116675dc34c67b4c11b554dd3cba0b",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/vl3wISzPScF5OzpSGF51bHjPPX10lp5j54ajGoi5SObauEe2.jpg?auth_key=1739184300-n1g9fhew2pn3-0-4ec09be22bcac025d6d990b8ee938430"
+            }
+        ],
+        "options": [
+            {
+                "text": "pr",
+                "positions": [
+                    1,
+                    2
+                ]
+            },
+            {
+                "text": "o",
+                "positions": [
+                    3
+                ]
+            },
+            {
+                "text": "j",
+                "positions": [
+                    4
+                ]
+            },
+            {
+                "text": "ect",
+                "positions": [
+                    5,
+                    6,
+                    7
+                ]
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": false,
+            "optionAudio": false
+        }
+    },
+    {
+        "uid": 1019,
+        "type": "SOUND_BLOCKS",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "project",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/WLCkPY594pnwsrAfsp7LaUg37yWwJ7twJPvtvYQ6cH7U34Ma.mp3?auth_key=1739184300-xv66wec886w8-0-05116675dc34c67b4c11b554dd3cba0b",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/vl3wISzPScF5OzpSGF51bHjPPX10lp5j54ajGoi5SObauEe2.jpg?auth_key=1739184300-n1g9fhew2pn3-0-4ec09be22bcac025d6d990b8ee938430"
+            }
+        ],
+        "options": [
+            {
+                "text": "pr",
+                "positions": [
+                    1,
+                    2
+                ]
+            },
+            {
+                "text": "o",
+                "positions": [
+                    3
+                ]
+            },
+            {
+                "text": "j",
+                "positions": [
+                    4
+                ]
+            },
+            {
+                "text": "ect",
+                "positions": [
+                    5,
+                    6,
+                    7
+                ]
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE_TEXT",
+            "optionDisplay": "AUDIO",
+            "stemAudio": true,
+            "optionAudio": false
+        }
+    },
+
+
+
+    {
+        "uid": 1009,
+        "type": "FILL_GAPS",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "When is {1}?\nIt is on the {2} of the 1st lunar month?\nWhat do you usually do on {3}?\nWe usually {4}, and exchange {5} during that day?",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/definition/4S22D8N4BXzqdYu3XzF8AyxaF9xmuV1eZVOqxviSMSjLGGJW.mp3?auth_key=1739184300-4zu9hmyvnqek-0-ed2fb6b6f29f0bedd9f541dbb9856c0c",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/hvlXsVgFvYtT7vMLLsz2A4Ue0nE462dzilvRU3d4CKJfX11i.jpg?auth_key=1739184300-dz9la8knknes-0-6331d3c6879aadb553bccf7da5ee799f"
+            }
+        ],
+        "options": [
+            {
+                "text": "the Spring Festival",
+                "positions": [
+                    1
+                ]
+            },
+            {
+                "text": "1st day",
+                "positions": [
+                    2
+                ]
+            },
+            {
+                "text": "that day",
+                "positions": [
+                    3
+                ]
+            },
+            {
+                "text": "make dumpling",
+                "positions": [
+                    4
+                ]
+            },
+            {
+                "text": "red envelopes",
+                "positions": [
+                    5
+                ]
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "TEXT",
+            "preTeaching": false,
+            "stemAudio": true,
+            "optionAudio": false,
+            "followSentence": false
+        }
+    },
+    {
+        "uid": 1009,
+        "type": "FILL_GAPS",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "When is {1}?\nIt is on the {2} of the 1st lunar month?\nWhat do you usually do on {3}?\nWe usually {4}, and exchange {5} during that day?",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/definition/4S22D8N4BXzqdYu3XzF8AyxaF9xmuV1eZVOqxviSMSjLGGJW.mp3?auth_key=1739184300-4zu9hmyvnqek-0-ed2fb6b6f29f0bedd9f541dbb9856c0c",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/hvlXsVgFvYtT7vMLLsz2A4Ue0nE462dzilvRU3d4CKJfX11i.jpg?auth_key=1739184300-dz9la8knknes-0-6331d3c6879aadb553bccf7da5ee799f"
+            }
+        ],
+        "options": [
+            {
+                "text": "the Spring Festival",
+                "positions": [
+                    1
+                ]
+            },
+            {
+                "text": "1st day",
+                "positions": [
+                    2
+                ]
+            },
+            {
+                "text": "that day",
+                "positions": [
+                    3
+                ]
+            },
+            {
+                "text": "make dumpling",
+                "positions": [
+                    4
+                ]
+            },
+            {
+                "text": "red envelopes",
+                "positions": [
+                    5
+                ]
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "TEXT",
+            "preTeaching": false,
+            "stemAudio": true,
+            "optionAudio": false,
+            "inputMode": "TYPING",
+            "followSentence": false
+        }
+    },
+    {
+        "uid": 1009,
+        "type": "FILL_GAPS",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "When is {1}?\nIt is on the {2} of the 1st lunar month?\nWhat do you usually do on {3}?\nWe usually {4}, and exchange {5} during that day?",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/definition/4S22D8N4BXzqdYu3XzF8AyxaF9xmuV1eZVOqxviSMSjLGGJW.mp3?auth_key=1739184300-4zu9hmyvnqek-0-ed2fb6b6f29f0bedd9f541dbb9856c0c",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/hvlXsVgFvYtT7vMLLsz2A4Ue0nE462dzilvRU3d4CKJfX11i.jpg?auth_key=1739184300-dz9la8knknes-0-6331d3c6879aadb553bccf7da5ee799f"
+            }
+        ],
+        "options": [
+            {
+                "text": "the Spring Festival",
+                "positions": [
+                    1
+                ]
+            },
+            {
+                "text": "1st day",
+                "positions": [
+                    2
+                ]
+            },
+            {
+                "text": "that day",
+                "positions": [
+                    3
+                ]
+            },
+            {
+                "text": "make dumpling",
+                "positions": [
+                    4
+                ]
+            },
+            {
+                "text": "red envelopes",
+                "positions": [
+                    5
+                ]
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "TEXT",
+            "preTeaching": false,
+            "stemAudio": true,
+            "optionAudio": false,
+            "inputMode": "TYPING",
+            "followSentence": true
+        }
+    },
+    {
+        "uid": 1009,
+        "type": "FILL_GAPS",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "When is {1}?\nIt is on the {2} of the 1st lunar month?\nWhat do you usually do on {3}?\nWe usually {4}, and exchange {5} during that day?",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/definition/4S22D8N4BXzqdYu3XzF8AyxaF9xmuV1eZVOqxviSMSjLGGJW.mp3?auth_key=1739184300-4zu9hmyvnqek-0-ed2fb6b6f29f0bedd9f541dbb9856c0c",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/hvlXsVgFvYtT7vMLLsz2A4Ue0nE462dzilvRU3d4CKJfX11i.jpg?auth_key=1739184300-dz9la8knknes-0-6331d3c6879aadb553bccf7da5ee799f"
+            }
+        ],
+        "options": [
+            {
+                "text": "the Spring Festival",
+                "positions": [
+                    1
+                ]
+            },
+            {
+                "text": "1st day",
+                "positions": [
+                    2
+                ]
+            },
+            {
+                "text": "that day",
+                "positions": [
+                    3
+                ]
+            },
+            {
+                "text": "make dumpling",
+                "positions": [
+                    4
+                ]
+            },
+            {
+                "text": "red envelopes",
+                "positions": [
+                    5
+                ]
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "TEXT",
+            "preTeaching": false,
+            "stemAudio": false,
+            "optionAudio": false,
+            "followSentence": false
+        }
+    },
+
+
+    {
+        "uid": 1012,
+        "type": "CROSS_WORD",
+        "purpose": "PRACTICE",
+        "stems": [
+            {
+                "text": "apple",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/1CQ64hvvUSLFgORJUCcUjrY5d7L5jM6Ryxt2HEFFVAkYLkyc.mp3?auth_key=1739184300-rensexasm7g4-0-a6d6d89d8721b15794651f515783ac9e",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-8tq3wnzhvr09-0-a160a924c060c78ae57ec7cc87723da6",
+                "position": [
+                    0,
+                    3
+                ],
+                "direction": "ACROSS"
+            },
+            {
+                "text": "pear",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/IN8Ukon6sVCWyfKT2EW2orQ5xtLRkmY3sr8vg8Zx7AZGoEFy.mp3?auth_key=1739184300-0etwdcr9xxjr-0-0c9258b0d9cf305b7cd75d8dda7ff56f",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/d0Ve203JQG7T8g2pPE7wwlSX1OPvBwDp9YHiWbjjzcLtQdSK.jpg?auth_key=1739184300-nag9ub3kxvec-0-b21a41a42a4ca9fa095bb4f5cd638c6c",
+                "position": [
+                    4,
+                    2
+                ],
+                "direction": "DOWN"
+            },
+            {
+                "text": "grape",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/mL6K0Hd6vNWQHbI9Ylv1MhpBDivu7dvvgBu0ayYe8IamST60.mp3?auth_key=1739184300-0ydaqc7s3wps-0-6f1e95ae77bc36bb30686115ff2afb39",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Vhx9uWMAE0O0MUCXUufpDA8sRtu6fN4WFrBmXpyjzcOXUZns.jpg?auth_key=1739184300-fwmml3zhb4w1-0-43c2f63fcd0f738c0b196e45fe37000c",
+                "position": [
+                    2,
+                    0
+                ],
+                "direction": "DOWN"
+            }
+        ],
+        "options": [
+            {
+                "text": "p",
+                "positions": [
+                    1,
+                    3
+                ]
+            },
+            {
+                "text": "p",
+                "positions": [
+                    1,
+                    3
+                ]
+            },
+            {
+                "text": "a",
+                "positions": [
+                    4,
+                    4
+                ]
+            },
+            {
+                "text": "a",
+                "positions": [
+                    2,
+                    2
+                ]
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": true,
+            "inputMode": "TYPING"
+        },
+        "estimatedTime": 20000
+    },
+
+
+
+    {
+        "uid": 1007,
+        "type": "KNOWLEDGE_POINT_CLASSIFY",
+        "purpose": "PRACTICE",
+        "stems": [
+            {
+                "text": "apple",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/1CQ64hvvUSLFgORJUCcUjrY5d7L5jM6Ryxt2HEFFVAkYLkyc.mp3?auth_key=1739184300-xcu4uuxdg9ak-0-44edfd228b89ffd024ba8c208a382e93",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-zq9fmxajeb13-0-2b454cbd62e26dfeb0ac6084c351bbcb",
+                "category": "vegetable"
+            },
+            {
+                "text": "pineapple",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/27t9OP4fcgM7Su8HFt136CWu3C0jYyuHVKa1v3FnO9DNoL3O.mp3?auth_key=1739184300-ubvbektu052u-0-5de7baf8b40799c63be91abfa1535f1d",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/PNjZTzeNGLuBiBJd8gDNsNeTFrhyquiqGmAZsnYa5sv5x7wl.jpg?auth_key=1739184300-x8x80s960alz-0-c301964b84e8b05040d7a71d740f68b6",
+                "category": "vegetable"
+            },
+            {
+                "text": "pear",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/IN8Ukon6sVCWyfKT2EW2orQ5xtLRkmY3sr8vg8Zx7AZGoEFy.mp3?auth_key=1739184300-449h6pr83hdx-0-981cdd83314c57d33e3b4ab2e961f2ba",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/d0Ve203JQG7T8g2pPE7wwlSX1OPvBwDp9YHiWbjjzcLtQdSK.jpg?auth_key=1739184300-z58whxnqxs9r-0-674cbc3d13c67fbe36d235c0b63ae3ff",
+                "category": "vegetable"
+            },
+            {
+                "text": "banana",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/aPrKMuezt8vxFMvhWfr6fzqstErWMC6tYNzOnyAB3MBmHULr.mp3?auth_key=1739184300-7c1gwt5xh8ma-0-40f6ea53850481587523c734c067f7cc",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/j6xaSn8azEhQSq6AYsldZ2tg63UNKGfL5BP5ifYfjdJRa0Yc.jpg?auth_key=1739184300-nm47az5efqgv-0-9a4e848de684d9c4cfd4ba998a2cd521",
+                "category": "vegetable"
+            },
+            {
+                "text": "carrot",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/KziG4nEQPgNnwZjTm5hVivCZShVSIN2l5crZe3RUrcdLkc1f.mp3?auth_key=1739184300-p5zfkl5gc25z-0-04176830ca92492e2ea0e12e255aaefd",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/EuQQPQbtjxB6ofcPjQ8sGctnfS8VpfrULU2uakCp46ZJ4KVh.jpg?auth_key=1739184300-zjtcjvnlytxy-0-d3f1bb1fccd2c737f964b4260400e78f",
+                "category": "fruit"
+            },
+            {
+                "text": "cucumber",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/CnLaPWXVX07Cz0jddNdF6ycBPTMjYchvOQLeNB0Y5D5aIYOu.mp3?auth_key=1739184300-j5ulxrnfdyns-0-e6f9252f9cd8ee9ddf87845f51da9f2e",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/nkIiDXhqkpLPsRxSdoKytBn5juq5wYkmkTeT1J50E5XZzZuB.jpg?auth_key=1739184300-mp25jchwwpb7-0-22d97426df14131da0aece1b15addd39",
+                "category": "fruit"
+            },
+            {
+                "text": "onion",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/111jlkCdlJU9VgJg2FU92L0OVJTKBnS7rwbn6SisExI5SnmO.mp3?auth_key=1739184300-1gvnqz8mmdzs-0-04dcf2cbc8ca498ae8f0891eb93d21bf",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/PLxQdKGozg7QVnocaAhrk2f7GvbDBwV98jvlweNyTiHeKjjb.jpg?auth_key=1739184300-tslzv1n985v9-0-9f8a8d8d261951c6f49e521920348901",
+                "category": "fruit"
+            },
+            {
+                "text": "eggplant",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/2EaJKaUfqZX99AZV5W0dDkoAE6xuZh2qK8XocsISLQdL7q1X.mp3?auth_key=1739184300-pwnfmkz9851f-0-5b6c6bcb7008bb2e8c8fe9a30d6f7762",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/7J5MekcY0yTKcqt9mTDbRh4cIXSiBcuHl3ZKVbwDRAiNmzsM.jpg?auth_key=1739184300-uly478lcf7ha-0-aa15c962e4d7ba54eac23771207bffb6",
+                "category": "fruit"
+            }
+        ],
+        "options": [
+            {
+                "text": "fruit",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/UIlTR9KZ4aeATSDO1STeDlL8UQCPTHhBarDMDWEpiXgsqR4g.mp3?auth_key=1739184300-wjt7eymfxq4q-0-5d493438d26f5e8a8c59853801bb8a3e",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/bE6r71FfPeWL1j86ahbOuCvqXaRr54hqYAJEiUvN21oqgBa5.jpg?auth_key=1739184300-063cjtv41mln-0-bc0963b5687bcbe0370498844165220d"
+            },
+            {
+                "text": "vegetable",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/AUfjy7mM9s7qV55MSDjE3xuOnPEc8Foc7LQXrWSsA1LteUZ4.mp3?auth_key=1739184300-6xh70qlqjavr-0-acc233083eaff7f2aec32a161d1e4c6a",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/azhGJpP9fcmpkEKoIlZ9oR4U1yopKhfWcoV7RIVDsHKMg0YY.jpg?auth_key=1739184300-fdjvnkup6tax-0-d15a51699ba5c1bf096e905ac7424ae1"
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": true
+        }
+    },
+    {
+        "uid": 1007,
+        "type": "KNOWLEDGE_POINT_CLASSIFY",
+        "purpose": "PRACTICE",
+        "stems": [
+            {
+                "text": "apple",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/1CQ64hvvUSLFgORJUCcUjrY5d7L5jM6Ryxt2HEFFVAkYLkyc.mp3?auth_key=1739184300-xcu4uuxdg9ak-0-44edfd228b89ffd024ba8c208a382e93",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-zq9fmxajeb13-0-2b454cbd62e26dfeb0ac6084c351bbcb",
+                "category": "vegetable"
+            },
+            {
+                "text": "pineapple",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/27t9OP4fcgM7Su8HFt136CWu3C0jYyuHVKa1v3FnO9DNoL3O.mp3?auth_key=1739184300-ubvbektu052u-0-5de7baf8b40799c63be91abfa1535f1d",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/PNjZTzeNGLuBiBJd8gDNsNeTFrhyquiqGmAZsnYa5sv5x7wl.jpg?auth_key=1739184300-x8x80s960alz-0-c301964b84e8b05040d7a71d740f68b6",
+                "category": "vegetable"
+            },
+            {
+                "text": "pear",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/IN8Ukon6sVCWyfKT2EW2orQ5xtLRkmY3sr8vg8Zx7AZGoEFy.mp3?auth_key=1739184300-449h6pr83hdx-0-981cdd83314c57d33e3b4ab2e961f2ba",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/d0Ve203JQG7T8g2pPE7wwlSX1OPvBwDp9YHiWbjjzcLtQdSK.jpg?auth_key=1739184300-z58whxnqxs9r-0-674cbc3d13c67fbe36d235c0b63ae3ff",
+                "category": "vegetable"
+            },
+            {
+                "text": "banana",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/aPrKMuezt8vxFMvhWfr6fzqstErWMC6tYNzOnyAB3MBmHULr.mp3?auth_key=1739184300-7c1gwt5xh8ma-0-40f6ea53850481587523c734c067f7cc",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/j6xaSn8azEhQSq6AYsldZ2tg63UNKGfL5BP5ifYfjdJRa0Yc.jpg?auth_key=1739184300-nm47az5efqgv-0-9a4e848de684d9c4cfd4ba998a2cd521",
+                "category": "vegetable"
+            },
+            {
+                "text": "carrot",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/KziG4nEQPgNnwZjTm5hVivCZShVSIN2l5crZe3RUrcdLkc1f.mp3?auth_key=1739184300-p5zfkl5gc25z-0-04176830ca92492e2ea0e12e255aaefd",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/EuQQPQbtjxB6ofcPjQ8sGctnfS8VpfrULU2uakCp46ZJ4KVh.jpg?auth_key=1739184300-zjtcjvnlytxy-0-d3f1bb1fccd2c737f964b4260400e78f",
+                "category": "fruit"
+            },
+            {
+                "text": "cucumber",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/CnLaPWXVX07Cz0jddNdF6ycBPTMjYchvOQLeNB0Y5D5aIYOu.mp3?auth_key=1739184300-j5ulxrnfdyns-0-e6f9252f9cd8ee9ddf87845f51da9f2e",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/nkIiDXhqkpLPsRxSdoKytBn5juq5wYkmkTeT1J50E5XZzZuB.jpg?auth_key=1739184300-mp25jchwwpb7-0-22d97426df14131da0aece1b15addd39",
+                "category": "fruit"
+            },
+            {
+                "text": "onion",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/111jlkCdlJU9VgJg2FU92L0OVJTKBnS7rwbn6SisExI5SnmO.mp3?auth_key=1739184300-1gvnqz8mmdzs-0-04dcf2cbc8ca498ae8f0891eb93d21bf",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/PLxQdKGozg7QVnocaAhrk2f7GvbDBwV98jvlweNyTiHeKjjb.jpg?auth_key=1739184300-tslzv1n985v9-0-9f8a8d8d261951c6f49e521920348901",
+                "category": "fruit"
+            },
+            {
+                "text": "eggplant",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/2EaJKaUfqZX99AZV5W0dDkoAE6xuZh2qK8XocsISLQdL7q1X.mp3?auth_key=1739184300-pwnfmkz9851f-0-5b6c6bcb7008bb2e8c8fe9a30d6f7762",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/7J5MekcY0yTKcqt9mTDbRh4cIXSiBcuHl3ZKVbwDRAiNmzsM.jpg?auth_key=1739184300-uly478lcf7ha-0-aa15c962e4d7ba54eac23771207bffb6",
+                "category": "fruit"
+            }
+        ],
+        "options": [
+            {
+                "text": "fruit",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/UIlTR9KZ4aeATSDO1STeDlL8UQCPTHhBarDMDWEpiXgsqR4g.mp3?auth_key=1739184300-wjt7eymfxq4q-0-5d493438d26f5e8a8c59853801bb8a3e",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/bE6r71FfPeWL1j86ahbOuCvqXaRr54hqYAJEiUvN21oqgBa5.jpg?auth_key=1739184300-063cjtv41mln-0-bc0963b5687bcbe0370498844165220d"
+            },
+            {
+                "text": "vegetable",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/AUfjy7mM9s7qV55MSDjE3xuOnPEc8Foc7LQXrWSsA1LteUZ4.mp3?auth_key=1739184300-6xh70qlqjavr-0-acc233083eaff7f2aec32a161d1e4c6a",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/azhGJpP9fcmpkEKoIlZ9oR4U1yopKhfWcoV7RIVDsHKMg0YY.jpg?auth_key=1739184300-fdjvnkup6tax-0-d15a51699ba5c1bf096e905ac7424ae1"
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": true
+        }
+    },
+    {
+        "uid": 1007,
+        "type": "KNOWLEDGE_POINT_CLASSIFY",
+        "purpose": "PRACTICE",
+        "stems": [
+            {
+                "text": "apple",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/1CQ64hvvUSLFgORJUCcUjrY5d7L5jM6Ryxt2HEFFVAkYLkyc.mp3?auth_key=1739184300-xcu4uuxdg9ak-0-44edfd228b89ffd024ba8c208a382e93",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-zq9fmxajeb13-0-2b454cbd62e26dfeb0ac6084c351bbcb",
+                "category": "vegetable"
+            },
+            {
+                "text": "pineapple",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/27t9OP4fcgM7Su8HFt136CWu3C0jYyuHVKa1v3FnO9DNoL3O.mp3?auth_key=1739184300-ubvbektu052u-0-5de7baf8b40799c63be91abfa1535f1d",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/PNjZTzeNGLuBiBJd8gDNsNeTFrhyquiqGmAZsnYa5sv5x7wl.jpg?auth_key=1739184300-x8x80s960alz-0-c301964b84e8b05040d7a71d740f68b6",
+                "category": "vegetable"
+            },
+            {
+                "text": "pear",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/IN8Ukon6sVCWyfKT2EW2orQ5xtLRkmY3sr8vg8Zx7AZGoEFy.mp3?auth_key=1739184300-449h6pr83hdx-0-981cdd83314c57d33e3b4ab2e961f2ba",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/d0Ve203JQG7T8g2pPE7wwlSX1OPvBwDp9YHiWbjjzcLtQdSK.jpg?auth_key=1739184300-z58whxnqxs9r-0-674cbc3d13c67fbe36d235c0b63ae3ff",
+                "category": "vegetable"
+            },
+            {
+                "text": "banana",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/aPrKMuezt8vxFMvhWfr6fzqstErWMC6tYNzOnyAB3MBmHULr.mp3?auth_key=1739184300-7c1gwt5xh8ma-0-40f6ea53850481587523c734c067f7cc",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/j6xaSn8azEhQSq6AYsldZ2tg63UNKGfL5BP5ifYfjdJRa0Yc.jpg?auth_key=1739184300-nm47az5efqgv-0-9a4e848de684d9c4cfd4ba998a2cd521",
+                "category": "vegetable"
+            },
+            {
+                "text": "carrot",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/KziG4nEQPgNnwZjTm5hVivCZShVSIN2l5crZe3RUrcdLkc1f.mp3?auth_key=1739184300-p5zfkl5gc25z-0-04176830ca92492e2ea0e12e255aaefd",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/EuQQPQbtjxB6ofcPjQ8sGctnfS8VpfrULU2uakCp46ZJ4KVh.jpg?auth_key=1739184300-zjtcjvnlytxy-0-d3f1bb1fccd2c737f964b4260400e78f",
+                "category": "fruit"
+            },
+            {
+                "text": "cucumber",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/CnLaPWXVX07Cz0jddNdF6ycBPTMjYchvOQLeNB0Y5D5aIYOu.mp3?auth_key=1739184300-j5ulxrnfdyns-0-e6f9252f9cd8ee9ddf87845f51da9f2e",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/nkIiDXhqkpLPsRxSdoKytBn5juq5wYkmkTeT1J50E5XZzZuB.jpg?auth_key=1739184300-mp25jchwwpb7-0-22d97426df14131da0aece1b15addd39",
+                "category": "fruit"
+            },
+            {
+                "text": "onion",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/111jlkCdlJU9VgJg2FU92L0OVJTKBnS7rwbn6SisExI5SnmO.mp3?auth_key=1739184300-1gvnqz8mmdzs-0-04dcf2cbc8ca498ae8f0891eb93d21bf",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/PLxQdKGozg7QVnocaAhrk2f7GvbDBwV98jvlweNyTiHeKjjb.jpg?auth_key=1739184300-tslzv1n985v9-0-9f8a8d8d261951c6f49e521920348901",
+                "category": "fruit"
+            },
+            {
+                "text": "eggplant",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/2EaJKaUfqZX99AZV5W0dDkoAE6xuZh2qK8XocsISLQdL7q1X.mp3?auth_key=1739184300-pwnfmkz9851f-0-5b6c6bcb7008bb2e8c8fe9a30d6f7762",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/7J5MekcY0yTKcqt9mTDbRh4cIXSiBcuHl3ZKVbwDRAiNmzsM.jpg?auth_key=1739184300-uly478lcf7ha-0-aa15c962e4d7ba54eac23771207bffb6",
+                "category": "fruit"
+            }
+        ],
+        "options": [
+            {
+                "text": "fruit",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/UIlTR9KZ4aeATSDO1STeDlL8UQCPTHhBarDMDWEpiXgsqR4g.mp3?auth_key=1739184300-wjt7eymfxq4q-0-5d493438d26f5e8a8c59853801bb8a3e",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/bE6r71FfPeWL1j86ahbOuCvqXaRr54hqYAJEiUvN21oqgBa5.jpg?auth_key=1739184300-063cjtv41mln-0-bc0963b5687bcbe0370498844165220d"
+            },
+            {
+                "text": "vegetable",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/AUfjy7mM9s7qV55MSDjE3xuOnPEc8Foc7LQXrWSsA1LteUZ4.mp3?auth_key=1739184300-6xh70qlqjavr-0-acc233083eaff7f2aec32a161d1e4c6a",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/azhGJpP9fcmpkEKoIlZ9oR4U1yopKhfWcoV7RIVDsHKMg0YY.jpg?auth_key=1739184300-fdjvnkup6tax-0-d15a51699ba5c1bf096e905ac7424ae1"
+            }
+        ],
+        "config": {
+            "stemDisplay": "AUDIO",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": true
+        }
+    },
+    {
+        "uid": 1007,
+        "type": "KNOWLEDGE_POINT_CLASSIFY",
+        "purpose": "PRACTICE",
+        "stems": [
+            {
+                "text": "apple",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/1CQ64hvvUSLFgORJUCcUjrY5d7L5jM6Ryxt2HEFFVAkYLkyc.mp3?auth_key=1739184300-xcu4uuxdg9ak-0-44edfd228b89ffd024ba8c208a382e93",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-zq9fmxajeb13-0-2b454cbd62e26dfeb0ac6084c351bbcb",
+                "category": "vegetable"
+            },
+            {
+                "text": "pineapple",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/27t9OP4fcgM7Su8HFt136CWu3C0jYyuHVKa1v3FnO9DNoL3O.mp3?auth_key=1739184300-ubvbektu052u-0-5de7baf8b40799c63be91abfa1535f1d",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/PNjZTzeNGLuBiBJd8gDNsNeTFrhyquiqGmAZsnYa5sv5x7wl.jpg?auth_key=1739184300-x8x80s960alz-0-c301964b84e8b05040d7a71d740f68b6",
+                "category": "vegetable"
+            },
+            {
+                "text": "pear",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/IN8Ukon6sVCWyfKT2EW2orQ5xtLRkmY3sr8vg8Zx7AZGoEFy.mp3?auth_key=1739184300-449h6pr83hdx-0-981cdd83314c57d33e3b4ab2e961f2ba",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/d0Ve203JQG7T8g2pPE7wwlSX1OPvBwDp9YHiWbjjzcLtQdSK.jpg?auth_key=1739184300-z58whxnqxs9r-0-674cbc3d13c67fbe36d235c0b63ae3ff",
+                "category": "vegetable"
+            },
+            {
+                "text": "banana",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/aPrKMuezt8vxFMvhWfr6fzqstErWMC6tYNzOnyAB3MBmHULr.mp3?auth_key=1739184300-7c1gwt5xh8ma-0-40f6ea53850481587523c734c067f7cc",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/j6xaSn8azEhQSq6AYsldZ2tg63UNKGfL5BP5ifYfjdJRa0Yc.jpg?auth_key=1739184300-nm47az5efqgv-0-9a4e848de684d9c4cfd4ba998a2cd521",
+                "category": "vegetable"
+            },
+            {
+                "text": "carrot",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/KziG4nEQPgNnwZjTm5hVivCZShVSIN2l5crZe3RUrcdLkc1f.mp3?auth_key=1739184300-p5zfkl5gc25z-0-04176830ca92492e2ea0e12e255aaefd",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/EuQQPQbtjxB6ofcPjQ8sGctnfS8VpfrULU2uakCp46ZJ4KVh.jpg?auth_key=1739184300-zjtcjvnlytxy-0-d3f1bb1fccd2c737f964b4260400e78f",
+                "category": "fruit"
+            },
+            {
+                "text": "cucumber",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/CnLaPWXVX07Cz0jddNdF6ycBPTMjYchvOQLeNB0Y5D5aIYOu.mp3?auth_key=1739184300-j5ulxrnfdyns-0-e6f9252f9cd8ee9ddf87845f51da9f2e",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/nkIiDXhqkpLPsRxSdoKytBn5juq5wYkmkTeT1J50E5XZzZuB.jpg?auth_key=1739184300-mp25jchwwpb7-0-22d97426df14131da0aece1b15addd39",
+                "category": "fruit"
+            },
+            {
+                "text": "onion",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/111jlkCdlJU9VgJg2FU92L0OVJTKBnS7rwbn6SisExI5SnmO.mp3?auth_key=1739184300-1gvnqz8mmdzs-0-04dcf2cbc8ca498ae8f0891eb93d21bf",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/PLxQdKGozg7QVnocaAhrk2f7GvbDBwV98jvlweNyTiHeKjjb.jpg?auth_key=1739184300-tslzv1n985v9-0-9f8a8d8d261951c6f49e521920348901",
+                "category": "fruit"
+            },
+            {
+                "text": "eggplant",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/2EaJKaUfqZX99AZV5W0dDkoAE6xuZh2qK8XocsISLQdL7q1X.mp3?auth_key=1739184300-pwnfmkz9851f-0-5b6c6bcb7008bb2e8c8fe9a30d6f7762",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/7J5MekcY0yTKcqt9mTDbRh4cIXSiBcuHl3ZKVbwDRAiNmzsM.jpg?auth_key=1739184300-uly478lcf7ha-0-aa15c962e4d7ba54eac23771207bffb6",
+                "category": "fruit"
+            }
+        ],
+        "options": [
+            {
+                "text": "fruit",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/UIlTR9KZ4aeATSDO1STeDlL8UQCPTHhBarDMDWEpiXgsqR4g.mp3?auth_key=1739184300-wjt7eymfxq4q-0-5d493438d26f5e8a8c59853801bb8a3e",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/bE6r71FfPeWL1j86ahbOuCvqXaRr54hqYAJEiUvN21oqgBa5.jpg?auth_key=1739184300-063cjtv41mln-0-bc0963b5687bcbe0370498844165220d"
+            },
+            {
+                "text": "vegetable",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/AUfjy7mM9s7qV55MSDjE3xuOnPEc8Foc7LQXrWSsA1LteUZ4.mp3?auth_key=1739184300-6xh70qlqjavr-0-acc233083eaff7f2aec32a161d1e4c6a",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/azhGJpP9fcmpkEKoIlZ9oR4U1yopKhfWcoV7RIVDsHKMg0YY.jpg?auth_key=1739184300-fdjvnkup6tax-0-d15a51699ba5c1bf096e905ac7424ae1"
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "IMAGE",
+            "stemAudio": false,
+            "optionAudio": true
+        }
+    },
+    {
+        "uid": 1007,
+        "type": "KNOWLEDGE_POINT_CLASSIFY",
+        "purpose": "PRACTICE",
+        "stems": [
+            {
+                "text": "apple",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/1CQ64hvvUSLFgORJUCcUjrY5d7L5jM6Ryxt2HEFFVAkYLkyc.mp3?auth_key=1739184300-xcu4uuxdg9ak-0-44edfd228b89ffd024ba8c208a382e93",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-zq9fmxajeb13-0-2b454cbd62e26dfeb0ac6084c351bbcb",
+                "category": "vegetable"
+            },
+            {
+                "text": "pineapple",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/27t9OP4fcgM7Su8HFt136CWu3C0jYyuHVKa1v3FnO9DNoL3O.mp3?auth_key=1739184300-ubvbektu052u-0-5de7baf8b40799c63be91abfa1535f1d",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/PNjZTzeNGLuBiBJd8gDNsNeTFrhyquiqGmAZsnYa5sv5x7wl.jpg?auth_key=1739184300-x8x80s960alz-0-c301964b84e8b05040d7a71d740f68b6",
+                "category": "vegetable"
+            },
+            {
+                "text": "pear",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/IN8Ukon6sVCWyfKT2EW2orQ5xtLRkmY3sr8vg8Zx7AZGoEFy.mp3?auth_key=1739184300-449h6pr83hdx-0-981cdd83314c57d33e3b4ab2e961f2ba",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/d0Ve203JQG7T8g2pPE7wwlSX1OPvBwDp9YHiWbjjzcLtQdSK.jpg?auth_key=1739184300-z58whxnqxs9r-0-674cbc3d13c67fbe36d235c0b63ae3ff",
+                "category": "vegetable"
+            },
+            {
+                "text": "banana",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/aPrKMuezt8vxFMvhWfr6fzqstErWMC6tYNzOnyAB3MBmHULr.mp3?auth_key=1739184300-7c1gwt5xh8ma-0-40f6ea53850481587523c734c067f7cc",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/j6xaSn8azEhQSq6AYsldZ2tg63UNKGfL5BP5ifYfjdJRa0Yc.jpg?auth_key=1739184300-nm47az5efqgv-0-9a4e848de684d9c4cfd4ba998a2cd521",
+                "category": "vegetable"
+            },
+            {
+                "text": "carrot",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/KziG4nEQPgNnwZjTm5hVivCZShVSIN2l5crZe3RUrcdLkc1f.mp3?auth_key=1739184300-p5zfkl5gc25z-0-04176830ca92492e2ea0e12e255aaefd",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/EuQQPQbtjxB6ofcPjQ8sGctnfS8VpfrULU2uakCp46ZJ4KVh.jpg?auth_key=1739184300-zjtcjvnlytxy-0-d3f1bb1fccd2c737f964b4260400e78f",
+                "category": "fruit"
+            },
+            {
+                "text": "cucumber",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/CnLaPWXVX07Cz0jddNdF6ycBPTMjYchvOQLeNB0Y5D5aIYOu.mp3?auth_key=1739184300-j5ulxrnfdyns-0-e6f9252f9cd8ee9ddf87845f51da9f2e",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/nkIiDXhqkpLPsRxSdoKytBn5juq5wYkmkTeT1J50E5XZzZuB.jpg?auth_key=1739184300-mp25jchwwpb7-0-22d97426df14131da0aece1b15addd39",
+                "category": "fruit"
+            },
+            {
+                "text": "onion",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/111jlkCdlJU9VgJg2FU92L0OVJTKBnS7rwbn6SisExI5SnmO.mp3?auth_key=1739184300-1gvnqz8mmdzs-0-04dcf2cbc8ca498ae8f0891eb93d21bf",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/PLxQdKGozg7QVnocaAhrk2f7GvbDBwV98jvlweNyTiHeKjjb.jpg?auth_key=1739184300-tslzv1n985v9-0-9f8a8d8d261951c6f49e521920348901",
+                "category": "fruit"
+            },
+            {
+                "text": "eggplant",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/2EaJKaUfqZX99AZV5W0dDkoAE6xuZh2qK8XocsISLQdL7q1X.mp3?auth_key=1739184300-pwnfmkz9851f-0-5b6c6bcb7008bb2e8c8fe9a30d6f7762",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/7J5MekcY0yTKcqt9mTDbRh4cIXSiBcuHl3ZKVbwDRAiNmzsM.jpg?auth_key=1739184300-uly478lcf7ha-0-aa15c962e4d7ba54eac23771207bffb6",
+                "category": "fruit"
+            }
+        ],
+        "options": [
+            {
+                "text": "fruit",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/UIlTR9KZ4aeATSDO1STeDlL8UQCPTHhBarDMDWEpiXgsqR4g.mp3?auth_key=1739184300-wjt7eymfxq4q-0-5d493438d26f5e8a8c59853801bb8a3e",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/bE6r71FfPeWL1j86ahbOuCvqXaRr54hqYAJEiUvN21oqgBa5.jpg?auth_key=1739184300-063cjtv41mln-0-bc0963b5687bcbe0370498844165220d"
+            },
+            {
+                "text": "vegetable",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/AUfjy7mM9s7qV55MSDjE3xuOnPEc8Foc7LQXrWSsA1LteUZ4.mp3?auth_key=1739184300-6xh70qlqjavr-0-acc233083eaff7f2aec32a161d1e4c6a",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/azhGJpP9fcmpkEKoIlZ9oR4U1yopKhfWcoV7RIVDsHKMg0YY.jpg?auth_key=1739184300-fdjvnkup6tax-0-d15a51699ba5c1bf096e905ac7424ae1"
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": false
+        }
+    },
+
+
+    {
+        "uid": 1014,
+        "type": "MEANING_IMAGE_JUDGMENT",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "apple",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/1CQ64hvvUSLFgORJUCcUjrY5d7L5jM6Ryxt2HEFFVAkYLkyc.mp3?auth_key=1739184300-l5tdfh9ye5gz-0-65453812daf4e8501933791599673ff9",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-rff89nz77nh5-0-166128299f0c8a0c1922f9373d034e35"
+            },
+            {
+                "text": "banana",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/KziG4nEQPgNnwZjTm5hVivCZShVSIN2l5crZe3RUrcdLkc1f.mp3?auth_key=1739184300-16lrg5a5g716-0-467f68829d731684abbc4988a9c6a93b",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/EuQQPQbtjxB6ofcPjQ8sGctnfS8VpfrULU2uakCp46ZJ4KVh.jpg?auth_key=1739184300-5sgj25vlfctv-0-e9f37a19ec19b18631fd895b1e69ca6e"
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE_TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": true
+        }
+    },
+    {
+        "uid": 1014,
+        "type": "MEANING_IMAGE_JUDGMENT",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "apple",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/1CQ64hvvUSLFgORJUCcUjrY5d7L5jM6Ryxt2HEFFVAkYLkyc.mp3?auth_key=1739184300-l5tdfh9ye5gz-0-65453812daf4e8501933791599673ff9",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-rff89nz77nh5-0-166128299f0c8a0c1922f9373d034e35"
+            },
+            {
+                "text": "banana",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/KziG4nEQPgNnwZjTm5hVivCZShVSIN2l5crZe3RUrcdLkc1f.mp3?auth_key=1739184300-16lrg5a5g716-0-467f68829d731684abbc4988a9c6a93b",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/EuQQPQbtjxB6ofcPjQ8sGctnfS8VpfrULU2uakCp46ZJ4KVh.jpg?auth_key=1739184300-5sgj25vlfctv-0-e9f37a19ec19b18631fd895b1e69ca6e"
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE",
+            "optionDisplay": "TEXT",
+            "stemAudio": false,
+            "optionAudio": true
+        }
+    },
+    {
+        "uid": 1014,
+        "type": "MEANING_IMAGE_JUDGMENT",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "apple",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/1CQ64hvvUSLFgORJUCcUjrY5d7L5jM6Ryxt2HEFFVAkYLkyc.mp3?auth_key=1739184300-l5tdfh9ye5gz-0-65453812daf4e8501933791599673ff9",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-rff89nz77nh5-0-166128299f0c8a0c1922f9373d034e35"
+            },
+            {
+                "text": "banana",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/KziG4nEQPgNnwZjTm5hVivCZShVSIN2l5crZe3RUrcdLkc1f.mp3?auth_key=1739184300-16lrg5a5g716-0-467f68829d731684abbc4988a9c6a93b",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/EuQQPQbtjxB6ofcPjQ8sGctnfS8VpfrULU2uakCp46ZJ4KVh.jpg?auth_key=1739184300-5sgj25vlfctv-0-e9f37a19ec19b18631fd895b1e69ca6e"
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": true
+        }
+    },
+    {
+        "uid": 1014,
+        "type": "MEANING_IMAGE_JUDGMENT",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "apple",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/1CQ64hvvUSLFgORJUCcUjrY5d7L5jM6Ryxt2HEFFVAkYLkyc.mp3?auth_key=1739184300-l5tdfh9ye5gz-0-65453812daf4e8501933791599673ff9",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-rff89nz77nh5-0-166128299f0c8a0c1922f9373d034e35"
+            },
+            {
+                "text": "banana",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/KziG4nEQPgNnwZjTm5hVivCZShVSIN2l5crZe3RUrcdLkc1f.mp3?auth_key=1739184300-16lrg5a5g716-0-467f68829d731684abbc4988a9c6a93b",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/EuQQPQbtjxB6ofcPjQ8sGctnfS8VpfrULU2uakCp46ZJ4KVh.jpg?auth_key=1739184300-5sgj25vlfctv-0-e9f37a19ec19b18631fd895b1e69ca6e"
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "AUDIO",
+            "stemAudio": true,
+            "optionAudio": true
+        }
+    },
+
+
+    {
+        "uid": 1002,
+        "type": "PRONUNCIATION_BREAKDOWN",
+        "purpose": "PRACTICE",
+        "stems": [
+            {
+                "text": "dog",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/FCPtTnNAQdl9VFDOBbWRZinlbrttCpgQbXPEt6mUXD4UIatM.mp3?auth_key=1739184300-7pzudv0eptme-0-89c38157b54333247b7a6d6d7f8852fb",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/a23nHXEVZiclMzQdZOWllaKeubbooDDl0nirfq6S8E932vf1.jpg?auth_key=1739184300-r90djnj43kyh-0-7feac1fc18551e38b6c9864260317d4b"
+            }
+        ],
+        "options": [
+            {
+                "text": "d",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/r6ijUdH2i75Hf8QVkTGb9qlhjsRYHdY8XzFssHECFR3SFLA2.mp3?auth_key=1739184300-cbbmr820tm3x-0-81bda27e6901336d63f1d860e3634ebb",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/morpheme/EgTih64bHBmrwHrgwdwl2VymdN0eFJ1jtVmRVTZH4haD0WHc.png?auth_key=1739184300-q6hk99ywta39-0-92f23b55da877d0e5cb90d5e53b1176f",
+                "positions": [
+                    1
+                ]
+            },
+            {
+                "text": "o",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/evdoNEmXyngBfboOFmy4OANRiNkBUgzcgbbwehwPzpWP1Ne9.mp3?auth_key=1739184300-d3v2es7a0bvz-0-f04f3a6b146f75e6a4de70e76418b65f",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/morpheme/L1cHbLUSHajMKuhpL4CMpgP3J3exmzm0Q3xF4ohPjspvjsWE.png?auth_key=1739184300-gsdvg4gty6vb-0-e7405694bb27ab6ca6bcf0db49594023",
+                "positions": [
+                    2
+                ]
+            },
+            {
+                "text": "g",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/v1ZaqvOGLWECeOoDoANxXPIiqCOiDnoPj3FNr5kdMAjeV91D.mp3?auth_key=1739184300-t3ej6ebuvh59-0-bb7d8b9b78101fab202d9e2fefd1d4f0",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/morpheme/5pIy8F3g5vkONBlrESzyly3D9etIujkdKcNJLpOFFLhIs90v.png?auth_key=1739184300-g3fc5m5n5426-0-70d2386b88f29fe7ae2e605e7d505f6e",
+                "positions": [
+                    3
+                ]
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE_TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": true
+        }
+    },
+
+    {
+        "uid": 1018,
+        "type": "WORD_SPELLING_FILL",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "app{{1}}",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-vl5cj1ppb0c5-0-f278df80fc1e5ee8b1910897228ac9d5"
+            }
+        ],
+        "options": [
+            {
+                "text": "e"
+            },
+            {
+                "text": "l"
+            },
+            {
+                "text": "le",
+                "positions": [
+                    1
+                ]
+            },
+            {
+                "text": "ke"
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE_TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": false,
+            "inputMode": "CHOICE"
+        }
+    },
+    {
+        "uid": 1018,
+        "type": "WORD_SPELLING_FILL",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "app{{1}}",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-vl5cj1ppb0c5-0-f278df80fc1e5ee8b1910897228ac9d5"
+            }
+        ],
+        "options": [
+            {
+                "text": "e"
+            },
+            {
+                "text": "l"
+            },
+            {
+                "text": "le",
+                "positions": [
+                    1
+                ]
+            },
+            {
+                "text": "ke"
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE_TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": false,
+            "optionAudio": false,
+            "inputMode": "CHOICE"
+        }
+    },
+    {
+        "uid": 1018,
+        "type": "WORD_SPELLING_FILL",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "app{{1}}",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-vl5cj1ppb0c5-0-f278df80fc1e5ee8b1910897228ac9d5"
+            }
+        ],
+        "options": [
+            {
+                "text": "e"
+            },
+            {
+                "text": "l"
+            },
+            {
+                "text": "le",
+                "positions": [
+                    1
+                ]
+            },
+            {
+                "text": "ke"
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE_TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": false,
+            "inputMode": "TYPING"
+        }
+    },
+    {
+        "uid": 1018,
+        "type": "WORD_SPELLING_FILL",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "app{{1}}",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-vl5cj1ppb0c5-0-f278df80fc1e5ee8b1910897228ac9d5"
+            }
+        ],
+        "options": [
+            {
+                "text": "e"
+            },
+            {
+                "text": "l"
+            },
+            {
+                "text": "le",
+                "positions": [
+                    1
+                ]
+            },
+            {
+                "text": "ke"
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": false,
+            "inputMode": "CHOICE"
+        }
+    },
+    {
+        "uid": 1018,
+        "type": "WORD_SPELLING_FILL",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "app{{1}}",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-vl5cj1ppb0c5-0-f278df80fc1e5ee8b1910897228ac9d5"
+            }
+        ],
+        "options": [
+            {
+                "text": "e"
+            },
+            {
+                "text": "l"
+            },
+            {
+                "text": "le",
+                "positions": [
+                    1
+                ]
+            },
+            {
+                "text": "ke"
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": false,
+            "optionAudio": false,
+            "inputMode": "CHOICE"
+        }
+    },
+    {
+        "uid": 1018,
+        "type": "WORD_SPELLING_FILL",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "app{{1}}",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-vl5cj1ppb0c5-0-f278df80fc1e5ee8b1910897228ac9d5"
+            }
+        ],
+        "options": [
+            {
+                "text": "e"
+            },
+            {
+                "text": "l"
+            },
+            {
+                "text": "le",
+                "positions": [
+                    1
+                ]
+            },
+            {
+                "text": "ke"
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": false,
+            "inputMode": "CHOICE"
+        }
+    },
+    {
+        "uid": 1018,
+        "type": "WORD_SPELLING_FILL",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "app{{1}}",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-vl5cj1ppb0c5-0-f278df80fc1e5ee8b1910897228ac9d5"
+            }
+        ],
+        "options": [
+            {
+                "text": "e"
+            },
+            {
+                "text": "l"
+            },
+            {
+                "text": "le",
+                "positions": [
+                    1
+                ]
+            },
+            {
+                "text": "ke"
+            }
+        ],
+        "config": {
+            "stemDisplay": "AUDIO",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": false,
+            "inputMode": "CHOICE"
+        }
+    },
+
+
+    {
+        "uid": 1003,
+        "type": "IMMERSIVE_CHAIN_LEARNING",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "rabbit",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/uKZ7HnCkqHOhVs4KqRTmn3KWhLhThBY2sG6nwnaQVDQYUawc.mp3?auth_key=1739184300-3qp1cvbyp80s-0-e33d419659cda626e8556cf0975f6437",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/fO8kABJJPM2mLZLJmtaag6lRz6fKB4j8mmt7TX7DH843nzyQ.jpg?auth_key=1739184300-xa6kn2uddhl4-0-bd31d38d0b7c76875f0e640d8905517d"
+            },
+            {
+                "text": "koala",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/MeG1Wq2DT64EISe4NU6BZoy4KgHFWh8T5IO2YUIf25VFeAho.mp3?auth_key=1739184300-481x0w7w8ebw-0-dd9133680380a80be3fadd6e3ba9d21d",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/irPFze2ufxZZXb6Gjc7Zn5XCTLfWjrEthMdhW5HMIPhc2358.jpg?auth_key=1739184300-def350ejjm5s-0-293263407aec94376eae63801a2c0b92"
+            },
+            {
+                "text": "carrot",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/KziG4nEQPgNnwZjTm5hVivCZShVSIN2l5crZe3RUrcdLkc1f.mp3?auth_key=1739184300-g3rst63sprj2-0-256fe0186eaf9adc597a6d7f3f3493ae",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/EuQQPQbtjxB6ofcPjQ8sGctnfS8VpfrULU2uakCp46ZJ4KVh.jpg?auth_key=1739184300-8ezvd7ymkjee-0-c97bf4795114c1b9403b2f6a6c779aea"
+            },
+            {
+                "text": "cucumber",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/CnLaPWXVX07Cz0jddNdF6ycBPTMjYchvOQLeNB0Y5D5aIYOu.mp3?auth_key=1739184300-mzwkx37c09l5-0-8ad5c1b3e437e7c7329a63a70632a68e",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/nkIiDXhqkpLPsRxSdoKytBn5juq5wYkmkTeT1J50E5XZzZuB.jpg?auth_key=1739184300-6zvyvuk5hf13-0-64ea10d115ad4a851cbb9b0f9775d0fc"
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE",
+            "optionDisplay": "TEXT",
+            "preTeaching": true,
+            "stemAudio": true,
+            "optionAudio": true
+        }
+    },
+    {
+        "uid": 1003,
+        "type": "IMMERSIVE_CHAIN_LEARNING",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "rabbit",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/uKZ7HnCkqHOhVs4KqRTmn3KWhLhThBY2sG6nwnaQVDQYUawc.mp3?auth_key=1739184300-3qp1cvbyp80s-0-e33d419659cda626e8556cf0975f6437",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/fO8kABJJPM2mLZLJmtaag6lRz6fKB4j8mmt7TX7DH843nzyQ.jpg?auth_key=1739184300-xa6kn2uddhl4-0-bd31d38d0b7c76875f0e640d8905517d"
+            },
+            {
+                "text": "koala",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/MeG1Wq2DT64EISe4NU6BZoy4KgHFWh8T5IO2YUIf25VFeAho.mp3?auth_key=1739184300-481x0w7w8ebw-0-dd9133680380a80be3fadd6e3ba9d21d",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/irPFze2ufxZZXb6Gjc7Zn5XCTLfWjrEthMdhW5HMIPhc2358.jpg?auth_key=1739184300-def350ejjm5s-0-293263407aec94376eae63801a2c0b92"
+            },
+            {
+                "text": "carrot",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/KziG4nEQPgNnwZjTm5hVivCZShVSIN2l5crZe3RUrcdLkc1f.mp3?auth_key=1739184300-g3rst63sprj2-0-256fe0186eaf9adc597a6d7f3f3493ae",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/EuQQPQbtjxB6ofcPjQ8sGctnfS8VpfrULU2uakCp46ZJ4KVh.jpg?auth_key=1739184300-8ezvd7ymkjee-0-c97bf4795114c1b9403b2f6a6c779aea"
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE",
+            "optionDisplay": "TEXT",
+            "preTeaching": true,
+            "stemAudio": true,
+            "optionAudio": false
+        }
+    },
+    {
+        "uid": 1003,
+        "type": "IMMERSIVE_CHAIN_LEARNING",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "rabbit",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/uKZ7HnCkqHOhVs4KqRTmn3KWhLhThBY2sG6nwnaQVDQYUawc.mp3?auth_key=1739184300-3qp1cvbyp80s-0-e33d419659cda626e8556cf0975f6437",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/fO8kABJJPM2mLZLJmtaag6lRz6fKB4j8mmt7TX7DH843nzyQ.jpg?auth_key=1739184300-xa6kn2uddhl4-0-bd31d38d0b7c76875f0e640d8905517d"
+            },
+            {
+                "text": "koala",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/MeG1Wq2DT64EISe4NU6BZoy4KgHFWh8T5IO2YUIf25VFeAho.mp3?auth_key=1739184300-481x0w7w8ebw-0-dd9133680380a80be3fadd6e3ba9d21d",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/irPFze2ufxZZXb6Gjc7Zn5XCTLfWjrEthMdhW5HMIPhc2358.jpg?auth_key=1739184300-def350ejjm5s-0-293263407aec94376eae63801a2c0b92"
+            }
+        ],
+        "config": {
+            "stemDisplay": "AUDIO",
+            "optionDisplay": "IMAGE",
+            "preTeaching": true,
+            "stemAudio": true,
+            "optionAudio": false
+        }
+    },
+    {
+        "uid": 1003,
+        "type": "IMMERSIVE_CHAIN_LEARNING",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "rabbit",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/uKZ7HnCkqHOhVs4KqRTmn3KWhLhThBY2sG6nwnaQVDQYUawc.mp3?auth_key=1739184300-3qp1cvbyp80s-0-e33d419659cda626e8556cf0975f6437",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/fO8kABJJPM2mLZLJmtaag6lRz6fKB4j8mmt7TX7DH843nzyQ.jpg?auth_key=1739184300-xa6kn2uddhl4-0-bd31d38d0b7c76875f0e640d8905517d"
+            },
+            {
+                "text": "koala",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/MeG1Wq2DT64EISe4NU6BZoy4KgHFWh8T5IO2YUIf25VFeAho.mp3?auth_key=1739184300-481x0w7w8ebw-0-dd9133680380a80be3fadd6e3ba9d21d",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/irPFze2ufxZZXb6Gjc7Zn5XCTLfWjrEthMdhW5HMIPhc2358.jpg?auth_key=1739184300-def350ejjm5s-0-293263407aec94376eae63801a2c0b92"
+            },
+            {
+                "text": "carrot",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/KziG4nEQPgNnwZjTm5hVivCZShVSIN2l5crZe3RUrcdLkc1f.mp3?auth_key=1739184300-g3rst63sprj2-0-256fe0186eaf9adc597a6d7f3f3493ae",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/EuQQPQbtjxB6ofcPjQ8sGctnfS8VpfrULU2uakCp46ZJ4KVh.jpg?auth_key=1739184300-8ezvd7ymkjee-0-c97bf4795114c1b9403b2f6a6c779aea"
+            },
+            {
+                "text": "cucumber",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/CnLaPWXVX07Cz0jddNdF6ycBPTMjYchvOQLeNB0Y5D5aIYOu.mp3?auth_key=1739184300-mzwkx37c09l5-0-8ad5c1b3e437e7c7329a63a70632a68e",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/nkIiDXhqkpLPsRxSdoKytBn5juq5wYkmkTeT1J50E5XZzZuB.jpg?auth_key=1739184300-6zvyvuk5hf13-0-64ea10d115ad4a851cbb9b0f9775d0fc"
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE",
+            "optionDisplay": "AUDIO",
+            "preTeaching": true,
+            "stemAudio": true,
+            "optionAudio": true
+        }
+    },
+    {
+        "uid": 1003,
+        "type": "IMMERSIVE_CHAIN_LEARNING",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "rabbit",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/uKZ7HnCkqHOhVs4KqRTmn3KWhLhThBY2sG6nwnaQVDQYUawc.mp3?auth_key=1739184300-3qp1cvbyp80s-0-e33d419659cda626e8556cf0975f6437",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/fO8kABJJPM2mLZLJmtaag6lRz6fKB4j8mmt7TX7DH843nzyQ.jpg?auth_key=1739184300-xa6kn2uddhl4-0-bd31d38d0b7c76875f0e640d8905517d"
+            },
+            {
+                "text": "koala",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/MeG1Wq2DT64EISe4NU6BZoy4KgHFWh8T5IO2YUIf25VFeAho.mp3?auth_key=1739184300-481x0w7w8ebw-0-dd9133680380a80be3fadd6e3ba9d21d",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/irPFze2ufxZZXb6Gjc7Zn5XCTLfWjrEthMdhW5HMIPhc2358.jpg?auth_key=1739184300-def350ejjm5s-0-293263407aec94376eae63801a2c0b92"
+            },
+            {
+                "text": "carrot",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/KziG4nEQPgNnwZjTm5hVivCZShVSIN2l5crZe3RUrcdLkc1f.mp3?auth_key=1739184300-g3rst63sprj2-0-256fe0186eaf9adc597a6d7f3f3493ae",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/EuQQPQbtjxB6ofcPjQ8sGctnfS8VpfrULU2uakCp46ZJ4KVh.jpg?auth_key=1739184300-8ezvd7ymkjee-0-c97bf4795114c1b9403b2f6a6c779aea"
+            },
+            {
+                "text": "cucumber",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/CnLaPWXVX07Cz0jddNdF6ycBPTMjYchvOQLeNB0Y5D5aIYOu.mp3?auth_key=1739184300-mzwkx37c09l5-0-8ad5c1b3e437e7c7329a63a70632a68e",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/nkIiDXhqkpLPsRxSdoKytBn5juq5wYkmkTeT1J50E5XZzZuB.jpg?auth_key=1739184300-6zvyvuk5hf13-0-64ea10d115ad4a851cbb9b0f9775d0fc"
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "IMAGE",
+            "preTeaching": false,
+            "stemAudio": false,
+            "optionAudio": true
+        }
+    },
+    {
+        "uid": 1003,
+        "type": "IMMERSIVE_CHAIN_LEARNING",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "rabbit",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/uKZ7HnCkqHOhVs4KqRTmn3KWhLhThBY2sG6nwnaQVDQYUawc.mp3?auth_key=1739184300-3qp1cvbyp80s-0-e33d419659cda626e8556cf0975f6437",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/fO8kABJJPM2mLZLJmtaag6lRz6fKB4j8mmt7TX7DH843nzyQ.jpg?auth_key=1739184300-xa6kn2uddhl4-0-bd31d38d0b7c76875f0e640d8905517d"
+            },
+            {
+                "text": "koala",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/MeG1Wq2DT64EISe4NU6BZoy4KgHFWh8T5IO2YUIf25VFeAho.mp3?auth_key=1739184300-481x0w7w8ebw-0-dd9133680380a80be3fadd6e3ba9d21d",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/irPFze2ufxZZXb6Gjc7Zn5XCTLfWjrEthMdhW5HMIPhc2358.jpg?auth_key=1739184300-def350ejjm5s-0-293263407aec94376eae63801a2c0b92"
+            },
+            {
+                "text": "carrot",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/KziG4nEQPgNnwZjTm5hVivCZShVSIN2l5crZe3RUrcdLkc1f.mp3?auth_key=1739184300-g3rst63sprj2-0-256fe0186eaf9adc597a6d7f3f3493ae",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/EuQQPQbtjxB6ofcPjQ8sGctnfS8VpfrULU2uakCp46ZJ4KVh.jpg?auth_key=1739184300-8ezvd7ymkjee-0-c97bf4795114c1b9403b2f6a6c779aea"
+            },
+            {
+                "text": "cucumber",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/CnLaPWXVX07Cz0jddNdF6ycBPTMjYchvOQLeNB0Y5D5aIYOu.mp3?auth_key=1739184300-mzwkx37c09l5-0-8ad5c1b3e437e7c7329a63a70632a68e",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/nkIiDXhqkpLPsRxSdoKytBn5juq5wYkmkTeT1J50E5XZzZuB.jpg?auth_key=1739184300-6zvyvuk5hf13-0-64ea10d115ad4a851cbb9b0f9775d0fc"
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE",
+            "optionDisplay": "AUDIO",
+            "preTeaching": false,
+            "stemAudio": false,
+            "optionAudio": true
+        }
+    },
+
+
+    {
+        "uid": 100022,
+        "type": "LISTEN_FIND_WORD",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "The boy is drawing an apple.",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/definition/uiSGm087oiVDfCBojhEzus1jFVJYKSJxdA5sq7UNtxFAhYax.mp3?auth_key=1739184300-u9l8tr4k1b95-0-3a0a8f77fb788e592b025817b0a1645a",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/DxLjvuu3TrYcInvjJ9CHijE2pzYShALaeZSP9ntVDAk99ozy.jpg?auth_key=1739184300-8xru0m554j7a-0-1a217cea9ddd00730d8756d9b44dec3b"
+            }
+        ],
+        "options": [
+            {
+                "text": "apple",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/1CQ64hvvUSLFgORJUCcUjrY5d7L5jM6Ryxt2HEFFVAkYLkyc.mp3?auth_key=1739184300-e5fpe6nlm5xq-0-1a5f6796a3141491489bd73407638c51",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-hw1mg3t4wxr2-0-8591216b522e8972932063b93f862d82"
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE_TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": false
+        }
+    },
+    {
+        "uid": 100022,
+        "type": "LISTEN_FIND_WORD",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "The boy is drawing an apple.",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/definition/uiSGm087oiVDfCBojhEzus1jFVJYKSJxdA5sq7UNtxFAhYax.mp3?auth_key=1739184300-u9l8tr4k1b95-0-3a0a8f77fb788e592b025817b0a1645a",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/DxLjvuu3TrYcInvjJ9CHijE2pzYShALaeZSP9ntVDAk99ozy.jpg?auth_key=1739184300-8xru0m554j7a-0-1a217cea9ddd00730d8756d9b44dec3b"
+            }
+        ],
+        "options": [
+            {
+                "text": "apple",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/1CQ64hvvUSLFgORJUCcUjrY5d7L5jM6Ryxt2HEFFVAkYLkyc.mp3?auth_key=1739184300-e5fpe6nlm5xq-0-1a5f6796a3141491489bd73407638c51",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-hw1mg3t4wxr2-0-8591216b522e8972932063b93f862d82"
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": false,
+            "optionAudio": false
+        }
+    },
+
+    {
+        "uid": 1004,
+        "type": "SINGLE_CHOICE",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "spoon",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/UwZQPPJypEyRbFqPLwNHpZgaEFfPWpy3sJqCvAuFaSxt6XHB.mp3?auth_key=1739184300-8kl4q9hu7wys-0-362f6e6c8964b13fd04d951e6b63f2cc",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/eAuqBb9DuF24GsxI2FfGdD0NB5zUvwIDAFLwBDvQqV0l9wCd.jpg?auth_key=1739184300-smn7yxrwvaw3-0-b8d82420ae2d46de07b902944adec77a"
+            }
+        ],
+        "options": [
+            {
+                "text": "eggplant",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/2EaJKaUfqZX99AZV5W0dDkoAE6xuZh2qK8XocsISLQdL7q1X.mp3?auth_key=1739184300-2d2xr8dhshr6-0-514e6b3eb9627481bc60348e39c5dfc2",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/7J5MekcY0yTKcqt9mTDbRh4cIXSiBcuHl3ZKVbwDRAiNmzsM.jpg?auth_key=1739184300-b9d0z4y9wf3d-0-934dfbcd222a5b95eaa952061087fef2",
+                "isAnswer": false
+            },
+            {
+                "text": "spoon",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/UwZQPPJypEyRbFqPLwNHpZgaEFfPWpy3sJqCvAuFaSxt6XHB.mp3?auth_key=1739184300-f3tqrg2shy8v-0-dcfe849ac335c2dd9ac327da1deb65aa",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/eAuqBb9DuF24GsxI2FfGdD0NB5zUvwIDAFLwBDvQqV0l9wCd.jpg?auth_key=1739184300-402qm47b4b1j-0-36c7bc1ba7a9041821799c3c0e64215a",
+                "isAnswer": true
+            },
+            {
+                "text": "onion",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/111jlkCdlJU9VgJg2FU92L0OVJTKBnS7rwbn6SisExI5SnmO.mp3?auth_key=1739184300-qh6zv223zr0d-0-fba9443ad2ccc9397d10a02c468cf54b",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/PLxQdKGozg7QVnocaAhrk2f7GvbDBwV98jvlweNyTiHeKjjb.jpg?auth_key=1739184300-3cdbpdwcq6sa-0-9993c25778803f61fe8c6e9e4ac871e2",
+                "isAnswer": false
+            }
+        ],
+        "config": {
+            "stemDisplay": "AUDIO",
+            "optionDisplay": "IMAGE",
+            "stemAudio": true,
+            "optionAudio": false
+        }
+    },
+    {
+        "uid": 1004,
+        "type": "SINGLE_CHOICE",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "spoon",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/UwZQPPJypEyRbFqPLwNHpZgaEFfPWpy3sJqCvAuFaSxt6XHB.mp3?auth_key=1739184300-8kl4q9hu7wys-0-362f6e6c8964b13fd04d951e6b63f2cc",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/eAuqBb9DuF24GsxI2FfGdD0NB5zUvwIDAFLwBDvQqV0l9wCd.jpg?auth_key=1739184300-smn7yxrwvaw3-0-b8d82420ae2d46de07b902944adec77a"
+            }
+        ],
+        "options": [
+            {
+                "text": "eggplant",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/2EaJKaUfqZX99AZV5W0dDkoAE6xuZh2qK8XocsISLQdL7q1X.mp3?auth_key=1739184300-2d2xr8dhshr6-0-514e6b3eb9627481bc60348e39c5dfc2",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/7J5MekcY0yTKcqt9mTDbRh4cIXSiBcuHl3ZKVbwDRAiNmzsM.jpg?auth_key=1739184300-b9d0z4y9wf3d-0-934dfbcd222a5b95eaa952061087fef2",
+                "isAnswer": false
+            },
+            {
+                "text": "spoon",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/UwZQPPJypEyRbFqPLwNHpZgaEFfPWpy3sJqCvAuFaSxt6XHB.mp3?auth_key=1739184300-f3tqrg2shy8v-0-dcfe849ac335c2dd9ac327da1deb65aa",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/eAuqBb9DuF24GsxI2FfGdD0NB5zUvwIDAFLwBDvQqV0l9wCd.jpg?auth_key=1739184300-402qm47b4b1j-0-36c7bc1ba7a9041821799c3c0e64215a",
+                "isAnswer": true
+            },
+            {
+                "text": "onion",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/111jlkCdlJU9VgJg2FU92L0OVJTKBnS7rwbn6SisExI5SnmO.mp3?auth_key=1739184300-qh6zv223zr0d-0-fba9443ad2ccc9397d10a02c468cf54b",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/PLxQdKGozg7QVnocaAhrk2f7GvbDBwV98jvlweNyTiHeKjjb.jpg?auth_key=1739184300-3cdbpdwcq6sa-0-9993c25778803f61fe8c6e9e4ac871e2",
+                "isAnswer": false
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "IMAGE",
+            "stemAudio": false,
+            "optionAudio": false
+        }
+    },
+    {
+        "uid": 1004,
+        "type": "SINGLE_CHOICE",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "spoon",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/UwZQPPJypEyRbFqPLwNHpZgaEFfPWpy3sJqCvAuFaSxt6XHB.mp3?auth_key=1739184300-8kl4q9hu7wys-0-362f6e6c8964b13fd04d951e6b63f2cc",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/eAuqBb9DuF24GsxI2FfGdD0NB5zUvwIDAFLwBDvQqV0l9wCd.jpg?auth_key=1739184300-smn7yxrwvaw3-0-b8d82420ae2d46de07b902944adec77a"
+            }
+        ],
+        "options": [
+            {
+                "text": "eggplant",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/2EaJKaUfqZX99AZV5W0dDkoAE6xuZh2qK8XocsISLQdL7q1X.mp3?auth_key=1739184300-2d2xr8dhshr6-0-514e6b3eb9627481bc60348e39c5dfc2",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/7J5MekcY0yTKcqt9mTDbRh4cIXSiBcuHl3ZKVbwDRAiNmzsM.jpg?auth_key=1739184300-b9d0z4y9wf3d-0-934dfbcd222a5b95eaa952061087fef2",
+                "isAnswer": false
+            },
+            {
+                "text": "spoon",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/UwZQPPJypEyRbFqPLwNHpZgaEFfPWpy3sJqCvAuFaSxt6XHB.mp3?auth_key=1739184300-f3tqrg2shy8v-0-dcfe849ac335c2dd9ac327da1deb65aa",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/eAuqBb9DuF24GsxI2FfGdD0NB5zUvwIDAFLwBDvQqV0l9wCd.jpg?auth_key=1739184300-402qm47b4b1j-0-36c7bc1ba7a9041821799c3c0e64215a",
+                "isAnswer": true
+            },
+            {
+                "text": "onion",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/111jlkCdlJU9VgJg2FU92L0OVJTKBnS7rwbn6SisExI5SnmO.mp3?auth_key=1739184300-qh6zv223zr0d-0-fba9443ad2ccc9397d10a02c468cf54b",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/PLxQdKGozg7QVnocaAhrk2f7GvbDBwV98jvlweNyTiHeKjjb.jpg?auth_key=1739184300-3cdbpdwcq6sa-0-9993c25778803f61fe8c6e9e4ac871e2",
+                "isAnswer": false
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "IMAGE",
+            "stemAudio": true,
+            "optionAudio": true
+        }
+    },
+    {
+        "uid": 1004,
+        "type": "SINGLE_CHOICE",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "spoon",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/UwZQPPJypEyRbFqPLwNHpZgaEFfPWpy3sJqCvAuFaSxt6XHB.mp3?auth_key=1739184300-8kl4q9hu7wys-0-362f6e6c8964b13fd04d951e6b63f2cc",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/eAuqBb9DuF24GsxI2FfGdD0NB5zUvwIDAFLwBDvQqV0l9wCd.jpg?auth_key=1739184300-smn7yxrwvaw3-0-b8d82420ae2d46de07b902944adec77a"
+            }
+        ],
+        "options": [
+            {
+                "text": "eggplant",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/2EaJKaUfqZX99AZV5W0dDkoAE6xuZh2qK8XocsISLQdL7q1X.mp3?auth_key=1739184300-2d2xr8dhshr6-0-514e6b3eb9627481bc60348e39c5dfc2",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/7J5MekcY0yTKcqt9mTDbRh4cIXSiBcuHl3ZKVbwDRAiNmzsM.jpg?auth_key=1739184300-b9d0z4y9wf3d-0-934dfbcd222a5b95eaa952061087fef2",
+                "isAnswer": false
+            },
+            {
+                "text": "spoon",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/UwZQPPJypEyRbFqPLwNHpZgaEFfPWpy3sJqCvAuFaSxt6XHB.mp3?auth_key=1739184300-f3tqrg2shy8v-0-dcfe849ac335c2dd9ac327da1deb65aa",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/eAuqBb9DuF24GsxI2FfGdD0NB5zUvwIDAFLwBDvQqV0l9wCd.jpg?auth_key=1739184300-402qm47b4b1j-0-36c7bc1ba7a9041821799c3c0e64215a",
+                "isAnswer": true
+            },
+            {
+                "text": "onion",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/111jlkCdlJU9VgJg2FU92L0OVJTKBnS7rwbn6SisExI5SnmO.mp3?auth_key=1739184300-qh6zv223zr0d-0-fba9443ad2ccc9397d10a02c468cf54b",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/PLxQdKGozg7QVnocaAhrk2f7GvbDBwV98jvlweNyTiHeKjjb.jpg?auth_key=1739184300-3cdbpdwcq6sa-0-9993c25778803f61fe8c6e9e4ac871e2",
+                "isAnswer": false
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "AUDIO",
+            "stemAudio": true,
+            "optionAudio": true
+        }
+    },
+    {
+        "uid": 1004,
+        "type": "SINGLE_CHOICE",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "spoon",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/UwZQPPJypEyRbFqPLwNHpZgaEFfPWpy3sJqCvAuFaSxt6XHB.mp3?auth_key=1739184300-8kl4q9hu7wys-0-362f6e6c8964b13fd04d951e6b63f2cc",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/eAuqBb9DuF24GsxI2FfGdD0NB5zUvwIDAFLwBDvQqV0l9wCd.jpg?auth_key=1739184300-smn7yxrwvaw3-0-b8d82420ae2d46de07b902944adec77a"
+            }
+        ],
+        "options": [
+            {
+                "text": "eggplant",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/2EaJKaUfqZX99AZV5W0dDkoAE6xuZh2qK8XocsISLQdL7q1X.mp3?auth_key=1739184300-2d2xr8dhshr6-0-514e6b3eb9627481bc60348e39c5dfc2",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/7J5MekcY0yTKcqt9mTDbRh4cIXSiBcuHl3ZKVbwDRAiNmzsM.jpg?auth_key=1739184300-b9d0z4y9wf3d-0-934dfbcd222a5b95eaa952061087fef2",
+                "isAnswer": false
+            },
+            {
+                "text": "spoon",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/UwZQPPJypEyRbFqPLwNHpZgaEFfPWpy3sJqCvAuFaSxt6XHB.mp3?auth_key=1739184300-f3tqrg2shy8v-0-dcfe849ac335c2dd9ac327da1deb65aa",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/eAuqBb9DuF24GsxI2FfGdD0NB5zUvwIDAFLwBDvQqV0l9wCd.jpg?auth_key=1739184300-402qm47b4b1j-0-36c7bc1ba7a9041821799c3c0e64215a",
+                "isAnswer": true
+            },
+            {
+                "text": "onion",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/111jlkCdlJU9VgJg2FU92L0OVJTKBnS7rwbn6SisExI5SnmO.mp3?auth_key=1739184300-qh6zv223zr0d-0-fba9443ad2ccc9397d10a02c468cf54b",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/PLxQdKGozg7QVnocaAhrk2f7GvbDBwV98jvlweNyTiHeKjjb.jpg?auth_key=1739184300-3cdbpdwcq6sa-0-9993c25778803f61fe8c6e9e4ac871e2",
+                "isAnswer": false
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": false
+        }
+    },
+
+
+    {
+        "uid": 1013,
+        "type": "WORD_GUESSING",
+        "purpose": "PRACTICE",
+        "stems": [
+            {
+                "text": "The color of this apple",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/FCPtTnNAQdl9VFDOBbWRZinlbrttCpgQbXPEt6mUXD4UIatM.mp3?auth_key=1739184300-34tt3jmk5z1z-0-170fbe8aefd23225541acc5357fe6f40",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/a23nHXEVZiclMzQdZOWllaKeubbooDDl0nirfq6S8E932vf1.jpg?auth_key=1739184300-as37js4l7k77-0-9ad810a1aedb3e74a9214ebf104fcdb0"
+            }
+        ],
+        "options": [
+            {
+                "text": "red",
+                "isAnswer": true
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE_TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": true
+        }
+    },
+
+
+    {
+        "uid": 1108,
+        "type": "SENTENCE_BUILDER",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "Saturn is the {{1}}, planet from the Sun.",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/definition/4rgwFsAgUHZqi67mogKiJMRgVfNyNqMOecWcdITOFQg8FSsP.mp3?auth_key=1739184300-xd7xleqhc8g3-0-a621f7beaa698749400ddd8dbd62dc1f",
+                "imageUrl": "http://img.timelywise.cn/ebook/cover/LgCzvL08qZ8G9LxJ78ffvO5S5iCK70IqG06RugAurmIxS9Xv.png?auth_key=1739184300-xwfvv37leaqe-0-c888bf88ee0bd40a72bc6e89fa6594f2"
+            }
+        ],
+        "options": [
+            {
+                "text": "sixth",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/12QDfiV77e6vuKGoiLOlljT4ptoxEWKnc5DYGYEdoofdux3J.mp3?auth_key=1739184300-l7qf3n4usx6j-0-66128f69914907060da4509126fa3a54",
+                "positions": [
+                    1
+                ]
+            },
+            {
+                "text": "sun",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/WfoJu9wLsghnLg4xVl31uGPb0DU8cE5J5GAnMoIUQXaIfCpb.mp3?auth_key=1739184300-ju5et17gyexp-0-422ee531cad8d082ff04cee2156c42d2"
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": true,
+            "inputMode": "TYPING"
+        }
+    },
+    {
+        "uid": 1108,
+        "type": "SENTENCE_BUILDER",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "Saturn is the {{1}}, planet from the Sun.",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/definition/4rgwFsAgUHZqi67mogKiJMRgVfNyNqMOecWcdITOFQg8FSsP.mp3?auth_key=1739184300-xd7xleqhc8g3-0-a621f7beaa698749400ddd8dbd62dc1f",
+                "imageUrl": "http://img.timelywise.cn/ebook/cover/LgCzvL08qZ8G9LxJ78ffvO5S5iCK70IqG06RugAurmIxS9Xv.png?auth_key=1739184300-xwfvv37leaqe-0-c888bf88ee0bd40a72bc6e89fa6594f2"
+            }
+        ],
+        "options": [
+            {
+                "text": "sixth",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/12QDfiV77e6vuKGoiLOlljT4ptoxEWKnc5DYGYEdoofdux3J.mp3?auth_key=1739184300-l7qf3n4usx6j-0-66128f69914907060da4509126fa3a54",
+                "positions": [
+                    1
+                ]
+            },
+            {
+                "text": "sun",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/WfoJu9wLsghnLg4xVl31uGPb0DU8cE5J5GAnMoIUQXaIfCpb.mp3?auth_key=1739184300-ju5et17gyexp-0-422ee531cad8d082ff04cee2156c42d2"
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": false,
+            "optionAudio": true,
+            "inputMode": "TYPING"
+        }
+    },
+
+    {
+        "uid": 1008,
+        "type": "SENTENCE_BUILDER",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "Saturn {{1}} is the {{2}}, planet {{3}} from {{4}} the .",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/definition/4rgwFsAgUHZqi67mogKiJMRgVfNyNqMOecWcdITOFQg8FSsP.mp3?auth_key=1739184300-68knurb31tfv-0-3e8d139f62b6cd060d7d4ea3de267bba",
+                "imageUrl": "http://img.timelywise.cn/ebook/cover/LgCzvL08qZ8G9LxJ78ffvO5S5iCK70IqG06RugAurmIxS9Xv.png?auth_key=1739184300-fk7531ys4v9u-0-1d680a5c415057894a0f9edf3e741bd6"
+            },
+            {
+                "text": "Saturn is the {{3}} planet in our {{4}}. ssdas {{5}}",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/definition/aNvWP2nojSI5dOCin7RYFH8deSeigkUnbKLwQr3P7VB0lGL3.mp3?auth_key=1739184300-5gyv749uwlje-0-54e5ccd275c75531f028f642f70e521d",
+                "imageUrl": "http://img.timelywise.cn/ebook/cover/P56nY3FZlu0ykOa5t0SYR1xuqsmWlerMrXI8vNABADBcVCy6.png?auth_key=1739184300-3pnn1tchyhpv-0-c308e7a5c829c0c40e4d75985fa4d90d"
+            }
+        ],
+        "options": [
+            {
+                "text": "sixth",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/12QDfiV77e6vuKGoiLOlljT4ptoxEWKnc5DYGYEdoofdux3J.mp3?auth_key=1739184300-ygdaydxjy3aw-0-a9ed8058434c53350413a73fd43a5206",
+                "positions": [
+                    1
+                ]
+            },
+            {
+                "text": "Sun",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/WfoJu9wLsghnLg4xVl31uGPb0DU8cE5J5GAnMoIUQXaIfCpb.mp3?auth_key=1739184300-qj7s3zxt2b6m-0-04242265af49c0a605789e29e9ebf9dd",
+                "positions": [
+                    2
+                ]
+            },
+            {
+                "text": "second-largest",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/8kHOBBubB385rjGkPIgUBcN4LxCPOHI52YLOv8F0uWjPlv6y.mp3?auth_key=1739184300-fxdu27k574al-0-1d54ecf3ed11c66d05f3d81ded28a18e",
+                "positions": [
+                    3
+                ]
+            },
+            {
+                "text": "solar system",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/ki8dbT74vMOXHmUW6pl246fe0mRkzICXyatGSLNf7rKizvfC.mp3?auth_key=1739184300-r46v6u3hh8xw-0-be2ef0e38e0f6baea204ce459339a72c",
+                "positions": [
+                    4
+                ]
+            },
+            {
+                "text": "solar systemsss",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/ki8dbT74vMOXHmUW6pl246fe0mRkzICXyatGSLNf7rKizvfC.mp3?auth_key=1739184300-r46v6u3hh8xw-0-be2ef0e38e0f6baea204ce459339a72c",
+                "positions": [
+                    5
+                ]
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE_TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": true,
+            "inputMode": "CHOICE"
+        }
+    },
+
+    {
+        "uid": 1008,
+        "type": "SENTENCE_BUILDER",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "Saturn is the {{1}}, planet from the {{2}}.",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/definition/4rgwFsAgUHZqi67mogKiJMRgVfNyNqMOecWcdITOFQg8FSsP.mp3?auth_key=1739184300-68knurb31tfv-0-3e8d139f62b6cd060d7d4ea3de267bba",
+                "imageUrl": "http://img.timelywise.cn/ebook/cover/LgCzvL08qZ8G9LxJ78ffvO5S5iCK70IqG06RugAurmIxS9Xv.png?auth_key=1739184300-fk7531ys4v9u-0-1d680a5c415057894a0f9edf3e741bd6"
+            },
+            {
+                "text": "Saturn is the {{3}} planet in our {{4}}.",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/definition/aNvWP2nojSI5dOCin7RYFH8deSeigkUnbKLwQr3P7VB0lGL3.mp3?auth_key=1739184300-5gyv749uwlje-0-54e5ccd275c75531f028f642f70e521d",
+                "imageUrl": "http://img.timelywise.cn/ebook/cover/P56nY3FZlu0ykOa5t0SYR1xuqsmWlerMrXI8vNABADBcVCy6.png?auth_key=1739184300-3pnn1tchyhpv-0-c308e7a5c829c0c40e4d75985fa4d90d"
+            }
+        ],
+        "options": [
+            {
+                "text": "sixth",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/12QDfiV77e6vuKGoiLOlljT4ptoxEWKnc5DYGYEdoofdux3J.mp3?auth_key=1739184300-ygdaydxjy3aw-0-a9ed8058434c53350413a73fd43a5206",
+                "positions": [
+                    1
+                ]
+            },
+            {
+                "text": "Sun",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/WfoJu9wLsghnLg4xVl31uGPb0DU8cE5J5GAnMoIUQXaIfCpb.mp3?auth_key=1739184300-qj7s3zxt2b6m-0-04242265af49c0a605789e29e9ebf9dd",
+                "positions": [
+                    2
+                ]
+            },
+            {
+                "text": "second-largest",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/8kHOBBubB385rjGkPIgUBcN4LxCPOHI52YLOv8F0uWjPlv6y.mp3?auth_key=1739184300-fxdu27k574al-0-1d54ecf3ed11c66d05f3d81ded28a18e",
+                "positions": [
+                    3
+                ]
+            },
+            {
+                "text": "solar system",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/ki8dbT74vMOXHmUW6pl246fe0mRkzICXyatGSLNf7rKizvfC.mp3?auth_key=1739184300-r46v6u3hh8xw-0-be2ef0e38e0f6baea204ce459339a72c",
+                "positions": [
+                    4
+                ]
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE_TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": false,
+            "optionAudio": true,
+            "inputMode": "CHOICE"
+        }
+    },
+
+    {
+        "uid": 1015,
+        "type": "WORD_HANDWRITING",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "dog",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/FCPtTnNAQdl9VFDOBbWRZinlbrttCpgQbXPEt6mUXD4UIatM.mp3?auth_key=1739184300-cml4nk6x6w0h-0-6c25882a423f42b158ee109306fdc74e",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/a23nHXEVZiclMzQdZOWllaKeubbooDDl0nirfq6S8E932vf1.jpg?auth_key=1739184300-3b660umj52yg-0-aa0711f9f08eef08887ad8862696e10c"
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE_TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": true
+        }
+    },
+    {
+        "uid": 1015,
+        "type": "WORD_HANDWRITING",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "dog",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/FCPtTnNAQdl9VFDOBbWRZinlbrttCpgQbXPEt6mUXD4UIatM.mp3?auth_key=1739184300-cml4nk6x6w0h-0-6c25882a423f42b158ee109306fdc74e",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/a23nHXEVZiclMzQdZOWllaKeubbooDDl0nirfq6S8E932vf1.jpg?auth_key=1739184300-3b660umj52yg-0-aa0711f9f08eef08887ad8862696e10c"
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE_TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": false,
+            "optionAudio": true
+        }
+    },
+    {
+        "uid": 1015,
+        "type": "WORD_HANDWRITING",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "dog",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/FCPtTnNAQdl9VFDOBbWRZinlbrttCpgQbXPEt6mUXD4UIatM.mp3?auth_key=1739184300-cml4nk6x6w0h-0-6c25882a423f42b158ee109306fdc74e",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/a23nHXEVZiclMzQdZOWllaKeubbooDDl0nirfq6S8E932vf1.jpg?auth_key=1739184300-3b660umj52yg-0-aa0711f9f08eef08887ad8862696e10c"
+            }
+        ],
+        "config": {
+            "stemDisplay": "AUDIO",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": true
+        }
+    },
+
+
+    {
+        "uid": 1020,
+        "type": "WORD_SPELLING",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "apple",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/1CQ64hvvUSLFgORJUCcUjrY5d7L5jM6Ryxt2HEFFVAkYLkyc.mp3?auth_key=1739184300-627pqx1rnajn-0-4c56858889671d9a0fdcc0a60995a7a9",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-1xk36zqc7u09-0-e9c067d9dd8b4434095fda4ec6bb8921"
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE_TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": false
+        }
+    },
+    {
+        "uid": 1020,
+        "type": "WORD_SPELLING",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "apple",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/1CQ64hvvUSLFgORJUCcUjrY5d7L5jM6Ryxt2HEFFVAkYLkyc.mp3?auth_key=1739184300-627pqx1rnajn-0-4c56858889671d9a0fdcc0a60995a7a9",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-1xk36zqc7u09-0-e9c067d9dd8b4434095fda4ec6bb8921"
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE_TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": false,
+            "optionAudio": false
+        }
+    },
+    {
+        "uid": 1020,
+        "type": "WORD_SPELLING",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "apple",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/1CQ64hvvUSLFgORJUCcUjrY5d7L5jM6Ryxt2HEFFVAkYLkyc.mp3?auth_key=1739184300-627pqx1rnajn-0-4c56858889671d9a0fdcc0a60995a7a9",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-1xk36zqc7u09-0-e9c067d9dd8b4434095fda4ec6bb8921"
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": false
+        }
+    },
+    {
+        "uid": 1020,
+        "type": "WORD_SPELLING",
+        "purpose": "LEARN",
+        "stems": [
+            {
+                "text": "apple",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/1CQ64hvvUSLFgORJUCcUjrY5d7L5jM6Ryxt2HEFFVAkYLkyc.mp3?auth_key=1739184300-627pqx1rnajn-0-4c56858889671d9a0fdcc0a60995a7a9",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Whvs5VU7SmAd8fX4rKVwye45OtCo0EnDpYNEYAkMQ6KwbSlp.jpg?auth_key=1739184300-1xk36zqc7u09-0-e9c067d9dd8b4434095fda4ec6bb8921"
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": false,
+            "optionAudio": false
+        }
+    },
+
+    {
+        "uid": 1011,
+        "type": "WORD_SEARCH",
+        "purpose": "PRACTICE",
+        "stems": [
+            {
+                "text": "boy",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/SFUllpOSzdai3bqIIgxTAZ1tBAHRuRYD3FalxMB7knHMdxVb.mp3?auth_key=1739184300-avjy09gxy3vm-0-55f61b67ca423c418116784788ca567b",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/DxLjvuu3TrYcInvjJ9CHijE2pzYShALaeZSP9ntVDAk99ozy.jpg?auth_key=1739184300-hr6p6uat0kvv-0-b965e84377b320aeae629f482a9750d0"
+            },
+            {
+                "text": "girl",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/nfb0GhDMCnxcacVOrfKpCRNiKer6nVrlfiI6NulhXeOGfccK.mp3?auth_key=1739184300-en8hugwnlnr6-0-f71d531261825d5a92d49a3b7ef97a1a",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/OSIqbFzy5FOc7fe2pZvirOjvpwZFJ2ybSpw1gO495XQo3ywx.jpg?auth_key=1739184300-be14rckksqr8-0-313eb27367f3ce670f6e0ee4d7828c1f"
+            },
+            {
+                "text": "project",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/WLCkPY594pnwsrAfsp7LaUg37yWwJ7twJPvtvYQ6cH7U34Ma.mp3?auth_key=1739184300-2myek2wte950-0-b6dc2a71e741880f660fe216ecf6af12",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/vl3wISzPScF5OzpSGF51bHjPPX10lp5j54ajGoi5SObauEe2.jpg?auth_key=1739184300-wucwxfx9ydmd-0-77d59ae31d59cdbfe33227141c5872e3"
+            },
+            {
+                "text": "grandmother",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/OiulRDnEMV7lACrhEkbO00PReZqzyXLB1eTedmBUXwTn2N3a.mp3?auth_key=1739184300-adyqtneshc51-0-d10d388ca76e7a98efe428d2d7c74444",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/B6GiTDoz4HjUIRwzOC1hdHlehqMFNCyKrOkxrHscSOSZJtTs.jpg?auth_key=1739184300-fs7f3m4l7lkk-0-52bb825c5400a520cc88f444890ab8e0"
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": false
+        }
+    },
+    {
+        "uid": 1011,
+        "type": "WORD_SEARCH",
+        "purpose": "PRACTICE",
+        "stems": [
+            {
+                "text": "boy",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/SFUllpOSzdai3bqIIgxTAZ1tBAHRuRYD3FalxMB7knHMdxVb.mp3?auth_key=1739184300-avjy09gxy3vm-0-55f61b67ca423c418116784788ca567b",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/DxLjvuu3TrYcInvjJ9CHijE2pzYShALaeZSP9ntVDAk99ozy.jpg?auth_key=1739184300-hr6p6uat0kvv-0-b965e84377b320aeae629f482a9750d0"
+            },
+            {
+                "text": "girl",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/nfb0GhDMCnxcacVOrfKpCRNiKer6nVrlfiI6NulhXeOGfccK.mp3?auth_key=1739184300-en8hugwnlnr6-0-f71d531261825d5a92d49a3b7ef97a1a",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/OSIqbFzy5FOc7fe2pZvirOjvpwZFJ2ybSpw1gO495XQo3ywx.jpg?auth_key=1739184300-be14rckksqr8-0-313eb27367f3ce670f6e0ee4d7828c1f"
+            },
+            {
+                "text": "project",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/WLCkPY594pnwsrAfsp7LaUg37yWwJ7twJPvtvYQ6cH7U34Ma.mp3?auth_key=1739184300-2myek2wte950-0-b6dc2a71e741880f660fe216ecf6af12",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/vl3wISzPScF5OzpSGF51bHjPPX10lp5j54ajGoi5SObauEe2.jpg?auth_key=1739184300-wucwxfx9ydmd-0-77d59ae31d59cdbfe33227141c5872e3"
+            },
+            {
+                "text": "grandmother",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/OiulRDnEMV7lACrhEkbO00PReZqzyXLB1eTedmBUXwTn2N3a.mp3?auth_key=1739184300-adyqtneshc51-0-d10d388ca76e7a98efe428d2d7c74444",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/B6GiTDoz4HjUIRwzOC1hdHlehqMFNCyKrOkxrHscSOSZJtTs.jpg?auth_key=1739184300-fs7f3m4l7lkk-0-52bb825c5400a520cc88f444890ab8e0"
+            }
+        ],
+        "config": {
+            "stemDisplay": "AUDIO",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": false
+        }
+    },
+    {
+        "uid": 1011,
+        "type": "WORD_SEARCH",
+        "purpose": "PRACTICE",
+        "stems": [
+            {
+                "text": "boy",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/SFUllpOSzdai3bqIIgxTAZ1tBAHRuRYD3FalxMB7knHMdxVb.mp3?auth_key=1739184300-avjy09gxy3vm-0-55f61b67ca423c418116784788ca567b",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/DxLjvuu3TrYcInvjJ9CHijE2pzYShALaeZSP9ntVDAk99ozy.jpg?auth_key=1739184300-hr6p6uat0kvv-0-b965e84377b320aeae629f482a9750d0"
+            },
+            {
+                "text": "girl",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/nfb0GhDMCnxcacVOrfKpCRNiKer6nVrlfiI6NulhXeOGfccK.mp3?auth_key=1739184300-en8hugwnlnr6-0-f71d531261825d5a92d49a3b7ef97a1a",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/OSIqbFzy5FOc7fe2pZvirOjvpwZFJ2ybSpw1gO495XQo3ywx.jpg?auth_key=1739184300-be14rckksqr8-0-313eb27367f3ce670f6e0ee4d7828c1f"
+            },
+            {
+                "text": "project",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/WLCkPY594pnwsrAfsp7LaUg37yWwJ7twJPvtvYQ6cH7U34Ma.mp3?auth_key=1739184300-2myek2wte950-0-b6dc2a71e741880f660fe216ecf6af12",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/vl3wISzPScF5OzpSGF51bHjPPX10lp5j54ajGoi5SObauEe2.jpg?auth_key=1739184300-wucwxfx9ydmd-0-77d59ae31d59cdbfe33227141c5872e3"
+            },
+            {
+                "text": "grandmother",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/OiulRDnEMV7lACrhEkbO00PReZqzyXLB1eTedmBUXwTn2N3a.mp3?auth_key=1739184300-adyqtneshc51-0-d10d388ca76e7a98efe428d2d7c74444",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/B6GiTDoz4HjUIRwzOC1hdHlehqMFNCyKrOkxrHscSOSZJtTs.jpg?auth_key=1739184300-fs7f3m4l7lkk-0-52bb825c5400a520cc88f444890ab8e0"
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": false,
+            "optionAudio": false
+        }
+    },
+    
+
+
+    {
+        "uid": 10000006,
+        "type": "PAIR_MATCHING",
+        "purpose": "PRACTICE",
+        "stems": [
+            {
+                "text": "sun",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/WfoJu9wLsghnLg4xVl31uGPb0DU8cE5J5GAnMoIUQXaIfCpb.mp3?auth_key=1739184300-a4hwswkqnp07-0-1c79b4f309dfcbaec0e377f2b26c832d",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/RnPK7qhTxhLXw6TqneoxGSc83YE7QSbfB3delUFoXRWYb1gM.jpg?auth_key=1739184300-j1cj49hbpyc0-0-a0f80ba8d8fee9895840a30f998c2dfe"
+            },
+            {
+                "text": "moon",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/zChKqnkeW5PGKGI6kQNXsa06PCkZyGnRdMLSGYTDbbz5ucFO.mp3?auth_key=1739184300-hylfzbgjy9qt-0-db26140d6fb3fcee8f47448c0b36c144",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Ubdn8zmRmiW10A7wituFskyAN0vFKENDV3yxWtp3klYqdvHG.jpg?auth_key=1739184300-75mueyfy9fec-0-b9133d519a871399edf504c07418461e"
+            },
+            {
+                "text": "social media",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/B7qpXBIPh4E9NQs2524nG6OzoSQsky84ra9UggfqcOBSdWVm.mp3?auth_key=1739184300-wt0ppkkvmrjd-0-7ddd3887a07a3150054c14ce6a0ce204",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/BkS448rUJUXujz7DM5ClhgRmUNMowg97URoZOrhqiflqErBq.jpg?auth_key=1739184300-c6tva5hl26tf-0-d0a090b451faad353f653a7e286d4b24"
+            }
+        ],
+        "options": [],
+        "config": {
+            "stemDisplay": "IMAGE",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": true
+        }
+    },
+
+    {
+        "uid": 10000005,
+        "type": "LABEL_PICTURE",
+        "purpose": "PRACTICE",
+        "stems": [
+            {
+                "imageUrl": "http://img.timelywise.cn/material/media/cover/SUskpvHeOPFrKKmUVX2fckNa7bkYS9gJBBYUwaYRTCCUztXD.jpeg?auth_key=1739184300-g4spb5nk3tx0-0-717854576a68de86b3ade2d00ec8137c"
+            }
+        ],
+        "options": [
+            {
+                "text": "a boy",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/HLNOUlMX6i8WNPguGWqTbuDTmjhpN5lYrR0kg4DntHTnE8FC.mp3?auth_key=1739184300-me3crkvtu1tj-0-8d0ebc73a6e4bc4d46c535b8e8a714f0",
+                "boxs": [
+                    0.5586340206185567,
+                    0.3247422680412371,
+                    100,
+                    50
+                ]
+            },
+            {
+                "text": "a girl",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/definition/VFlVnZJeb9cuVl8yjl0r0kJAo8IXlHupYfppB03UebILnz6B.mp3?auth_key=1739184300-n8nvy197kuh3-0-41f04fee63d49d01b74965925db7bd21",
+                "boxs": [
+                    0.2472582253240279,
+                    0.47808764940239046,
+                    100,
+                    50
+                ]
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": true
+        }
+    },
+    {
+        "uid": 10000005,
+        "type": "LABEL_PICTURE",
+        "purpose": "PRACTICE",
+        "stems": [
+            {
+                "imageUrl": "http://img.timelywise.cn/material/media/cover/SUskpvHeOPFrKKmUVX2fckNa7bkYS9gJBBYUwaYRTCCUztXD.jpeg?auth_key=1739184300-g4spb5nk3tx0-0-717854576a68de86b3ade2d00ec8137c"
+            }
+        ],
+        "options": [
+            {
+                "text": "a boy",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/HLNOUlMX6i8WNPguGWqTbuDTmjhpN5lYrR0kg4DntHTnE8FC.mp3?auth_key=1739184300-me3crkvtu1tj-0-8d0ebc73a6e4bc4d46c535b8e8a714f0",
+                "boxs": [
+                    0.5586340206185567,
+                    0.3247422680412371,
+                    100,
+                    50
+                ]
+            },
+            {
+                "text": "a girl",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/definition/VFlVnZJeb9cuVl8yjl0r0kJAo8IXlHupYfppB03UebILnz6B.mp3?auth_key=1739184300-n8nvy197kuh3-0-41f04fee63d49d01b74965925db7bd21",
+                "boxs": [
+                    0.2472582253240279,
+                    0.47808764940239046,
+                    100,
+                    50
+                ]
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE",
+            "optionDisplay": "AUDIO",
+            "stemAudio": true,
+            "optionAudio": true
+        }
+    },
+    {
+        "uid": 10000005,
+        "type": "LABEL_PICTURE",
+        "purpose": "PRACTICE",
+        "stems": [
+            {
+                "imageUrl": "http://img.timelywise.cn/material/media/cover/SUskpvHeOPFrKKmUVX2fckNa7bkYS9gJBBYUwaYRTCCUztXD.jpeg?auth_key=1739184300-g4spb5nk3tx0-0-717854576a68de86b3ade2d00ec8137c"
+            }
+        ],
+        "options": [
+            {
+                "text": "a boy",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/HLNOUlMX6i8WNPguGWqTbuDTmjhpN5lYrR0kg4DntHTnE8FC.mp3?auth_key=1739184300-me3crkvtu1tj-0-8d0ebc73a6e4bc4d46c535b8e8a714f0",
+                "boxs": [
+                    0.5586340206185567,
+                    0.3247422680412371,
+                    100,
+                    50
+                ]
+            },
+            {
+                "text": "a girl",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/definition/VFlVnZJeb9cuVl8yjl0r0kJAo8IXlHupYfppB03UebILnz6B.mp3?auth_key=1739184300-n8nvy197kuh3-0-41f04fee63d49d01b74965925db7bd21",
+                "boxs": [
+                    0.2472582253240279,
+                    0.47808764940239046,
+                    100,
+                    50
+                ]
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": false
+        }
+    },
+
+    {
+        "uid": 10000005,
+        "type": "GRID_CONNECTION",
+        "purpose": "PRACTICE",
+        "stems": [
+            {
+                "text": "sun",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/WfoJu9wLsghnLg4xVl31uGPb0DU8cE5J5GAnMoIUQXaIfCpb.mp3?auth_key=1739184300-a4hwswkqnp07-0-1c79b4f309dfcbaec0e377f2b26c832d",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/RnPK7qhTxhLXw6TqneoxGSc83YE7QSbfB3delUFoXRWYb1gM.jpg?auth_key=1739184300-j1cj49hbpyc0-0-a0f80ba8d8fee9895840a30f998c2dfe"
+            },
+            {
+                "text": "moon",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/zChKqnkeW5PGKGI6kQNXsa06PCkZyGnRdMLSGYTDbbz5ucFO.mp3?auth_key=1739184300-hylfzbgjy9qt-0-db26140d6fb3fcee8f47448c0b36c144",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Ubdn8zmRmiW10A7wituFskyAN0vFKENDV3yxWtp3klYqdvHG.jpg?auth_key=1739184300-75mueyfy9fec-0-b9133d519a871399edf504c07418461e"
+            },
+            {
+                "text": "social media",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/B7qpXBIPh4E9NQs2524nG6OzoSQsky84ra9UggfqcOBSdWVm.mp3?auth_key=1739184300-wt0ppkkvmrjd-0-7ddd3887a07a3150054c14ce6a0ce204",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/BkS448rUJUXujz7DM5ClhgRmUNMowg97URoZOrhqiflqErBq.jpg?auth_key=1739184300-c6tva5hl26tf-0-d0a090b451faad353f653a7e286d4b24"
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": false
+        }
+    },
+    {
+        "uid": 10000005,
+        "type": "GRID_CONNECTION",
+        "purpose": "PRACTICE",
+        "stems": [
+            {
+                "text": "sun",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/WfoJu9wLsghnLg4xVl31uGPb0DU8cE5J5GAnMoIUQXaIfCpb.mp3?auth_key=1739184300-a4hwswkqnp07-0-1c79b4f309dfcbaec0e377f2b26c832d",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/RnPK7qhTxhLXw6TqneoxGSc83YE7QSbfB3delUFoXRWYb1gM.jpg?auth_key=1739184300-j1cj49hbpyc0-0-a0f80ba8d8fee9895840a30f998c2dfe"
+            },
+            {
+                "text": "moon",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/zChKqnkeW5PGKGI6kQNXsa06PCkZyGnRdMLSGYTDbbz5ucFO.mp3?auth_key=1739184300-hylfzbgjy9qt-0-db26140d6fb3fcee8f47448c0b36c144",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Ubdn8zmRmiW10A7wituFskyAN0vFKENDV3yxWtp3klYqdvHG.jpg?auth_key=1739184300-75mueyfy9fec-0-b9133d519a871399edf504c07418461e"
+            },
+            {
+                "text": "social media",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/B7qpXBIPh4E9NQs2524nG6OzoSQsky84ra9UggfqcOBSdWVm.mp3?auth_key=1739184300-wt0ppkkvmrjd-0-7ddd3887a07a3150054c14ce6a0ce204",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/BkS448rUJUXujz7DM5ClhgRmUNMowg97URoZOrhqiflqErBq.jpg?auth_key=1739184300-c6tva5hl26tf-0-d0a090b451faad353f653a7e286d4b24"
+            }
+        ],
+        "config": {
+            "stemDisplay": "TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": false,
+            "optionAudio": false
+        }
+    },
+    {
+        "uid": 10000005,
+        "type": "GRID_CONNECTION",
+        "purpose": "PRACTICE",
+        "stems": [
+            {
+                "text": "sun",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/WfoJu9wLsghnLg4xVl31uGPb0DU8cE5J5GAnMoIUQXaIfCpb.mp3?auth_key=1739184300-a4hwswkqnp07-0-1c79b4f309dfcbaec0e377f2b26c832d",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/RnPK7qhTxhLXw6TqneoxGSc83YE7QSbfB3delUFoXRWYb1gM.jpg?auth_key=1739184300-j1cj49hbpyc0-0-a0f80ba8d8fee9895840a30f998c2dfe"
+            },
+            {
+                "text": "moon",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/zChKqnkeW5PGKGI6kQNXsa06PCkZyGnRdMLSGYTDbbz5ucFO.mp3?auth_key=1739184300-hylfzbgjy9qt-0-db26140d6fb3fcee8f47448c0b36c144",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Ubdn8zmRmiW10A7wituFskyAN0vFKENDV3yxWtp3klYqdvHG.jpg?auth_key=1739184300-75mueyfy9fec-0-b9133d519a871399edf504c07418461e"
+            },
+            {
+                "text": "social media",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/B7qpXBIPh4E9NQs2524nG6OzoSQsky84ra9UggfqcOBSdWVm.mp3?auth_key=1739184300-wt0ppkkvmrjd-0-7ddd3887a07a3150054c14ce6a0ce204",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/BkS448rUJUXujz7DM5ClhgRmUNMowg97URoZOrhqiflqErBq.jpg?auth_key=1739184300-c6tva5hl26tf-0-d0a090b451faad353f653a7e286d4b24"
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE_TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": false
+        }
+    },
+    {
+        "uid": 10000005,
+        "type": "GRID_CONNECTION",
+        "purpose": "PRACTICE",
+        "stems": [
+            {
+                "text": "sun",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/WfoJu9wLsghnLg4xVl31uGPb0DU8cE5J5GAnMoIUQXaIfCpb.mp3?auth_key=1739184300-a4hwswkqnp07-0-1c79b4f309dfcbaec0e377f2b26c832d",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/RnPK7qhTxhLXw6TqneoxGSc83YE7QSbfB3delUFoXRWYb1gM.jpg?auth_key=1739184300-j1cj49hbpyc0-0-a0f80ba8d8fee9895840a30f998c2dfe"
+            },
+            {
+                "text": "moon",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/zChKqnkeW5PGKGI6kQNXsa06PCkZyGnRdMLSGYTDbbz5ucFO.mp3?auth_key=1739184300-hylfzbgjy9qt-0-db26140d6fb3fcee8f47448c0b36c144",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Ubdn8zmRmiW10A7wituFskyAN0vFKENDV3yxWtp3klYqdvHG.jpg?auth_key=1739184300-75mueyfy9fec-0-b9133d519a871399edf504c07418461e"
+            },
+            {
+                "text": "social media",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/B7qpXBIPh4E9NQs2524nG6OzoSQsky84ra9UggfqcOBSdWVm.mp3?auth_key=1739184300-wt0ppkkvmrjd-0-7ddd3887a07a3150054c14ce6a0ce204",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/BkS448rUJUXujz7DM5ClhgRmUNMowg97URoZOrhqiflqErBq.jpg?auth_key=1739184300-c6tva5hl26tf-0-d0a090b451faad353f653a7e286d4b24"
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE_TEXT",
+            "optionDisplay": "TEXT",
+            "stemAudio": false,
+            "optionAudio": false
+        }
+    },
+    {
+        "uid": 10000005,
+        "type": "GRID_CONNECTION",
+        "purpose": "PRACTICE",
+        "stems": [
+            {
+                "text": "sun",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/WfoJu9wLsghnLg4xVl31uGPb0DU8cE5J5GAnMoIUQXaIfCpb.mp3?auth_key=1739184300-a4hwswkqnp07-0-1c79b4f309dfcbaec0e377f2b26c832d",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/RnPK7qhTxhLXw6TqneoxGSc83YE7QSbfB3delUFoXRWYb1gM.jpg?auth_key=1739184300-j1cj49hbpyc0-0-a0f80ba8d8fee9895840a30f998c2dfe"
+            },
+            {
+                "text": "moon",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/zChKqnkeW5PGKGI6kQNXsa06PCkZyGnRdMLSGYTDbbz5ucFO.mp3?auth_key=1739184300-hylfzbgjy9qt-0-db26140d6fb3fcee8f47448c0b36c144",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Ubdn8zmRmiW10A7wituFskyAN0vFKENDV3yxWtp3klYqdvHG.jpg?auth_key=1739184300-75mueyfy9fec-0-b9133d519a871399edf504c07418461e"
+            },
+            {
+                "text": "social media",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/B7qpXBIPh4E9NQs2524nG6OzoSQsky84ra9UggfqcOBSdWVm.mp3?auth_key=1739184300-wt0ppkkvmrjd-0-7ddd3887a07a3150054c14ce6a0ce204",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/BkS448rUJUXujz7DM5ClhgRmUNMowg97URoZOrhqiflqErBq.jpg?auth_key=1739184300-c6tva5hl26tf-0-d0a090b451faad353f653a7e286d4b24"
+            }
+        ],
+        "config": {
+            "stemDisplay": "AUDIO",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": false
+        }
+    },
+    {
+        "uid": 10000005,
+        "type": "GRID_CONNECTION",
+        "purpose": "PRACTICE",
+        "stems": [
+            {
+                "text": "sun",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/WfoJu9wLsghnLg4xVl31uGPb0DU8cE5J5GAnMoIUQXaIfCpb.mp3?auth_key=1739184300-a4hwswkqnp07-0-1c79b4f309dfcbaec0e377f2b26c832d",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/RnPK7qhTxhLXw6TqneoxGSc83YE7QSbfB3delUFoXRWYb1gM.jpg?auth_key=1739184300-j1cj49hbpyc0-0-a0f80ba8d8fee9895840a30f998c2dfe"
+            },
+            {
+                "text": "moon",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/zChKqnkeW5PGKGI6kQNXsa06PCkZyGnRdMLSGYTDbbz5ucFO.mp3?auth_key=1739184300-hylfzbgjy9qt-0-db26140d6fb3fcee8f47448c0b36c144",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Ubdn8zmRmiW10A7wituFskyAN0vFKENDV3yxWtp3klYqdvHG.jpg?auth_key=1739184300-75mueyfy9fec-0-b9133d519a871399edf504c07418461e"
+            },
+            {
+                "text": "social media",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/B7qpXBIPh4E9NQs2524nG6OzoSQsky84ra9UggfqcOBSdWVm.mp3?auth_key=1739184300-wt0ppkkvmrjd-0-7ddd3887a07a3150054c14ce6a0ce204",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/BkS448rUJUXujz7DM5ClhgRmUNMowg97URoZOrhqiflqErBq.jpg?auth_key=1739184300-c6tva5hl26tf-0-d0a090b451faad353f653a7e286d4b24"
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE",
+            "optionDisplay": "TEXT",
+            "stemAudio": true,
+            "optionAudio": false
+        }
+    },
+    {
+        "uid": 10000005,
+        "type": "GRID_CONNECTION",
+        "purpose": "PRACTICE",
+        "stems": [
+            {
+                "text": "sun",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/WfoJu9wLsghnLg4xVl31uGPb0DU8cE5J5GAnMoIUQXaIfCpb.mp3?auth_key=1739184300-a4hwswkqnp07-0-1c79b4f309dfcbaec0e377f2b26c832d",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/RnPK7qhTxhLXw6TqneoxGSc83YE7QSbfB3delUFoXRWYb1gM.jpg?auth_key=1739184300-j1cj49hbpyc0-0-a0f80ba8d8fee9895840a30f998c2dfe"
+            },
+            {
+                "text": "moon",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/zChKqnkeW5PGKGI6kQNXsa06PCkZyGnRdMLSGYTDbbz5ucFO.mp3?auth_key=1739184300-hylfzbgjy9qt-0-db26140d6fb3fcee8f47448c0b36c144",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/Ubdn8zmRmiW10A7wituFskyAN0vFKENDV3yxWtp3klYqdvHG.jpg?auth_key=1739184300-75mueyfy9fec-0-b9133d519a871399edf504c07418461e"
+            },
+            {
+                "text": "social media",
+                "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/B7qpXBIPh4E9NQs2524nG6OzoSQsky84ra9UggfqcOBSdWVm.mp3?auth_key=1739184300-wt0ppkkvmrjd-0-7ddd3887a07a3150054c14ce6a0ce204",
+                "imageUrl": "http://img.timelywise.cn/knowledge/en/definition/BkS448rUJUXujz7DM5ClhgRmUNMowg97URoZOrhqiflqErBq.jpg?auth_key=1739184300-c6tva5hl26tf-0-d0a090b451faad353f653a7e286d4b24"
+            }
+        ],
+        "config": {
+            "stemDisplay": "IMAGE",
+            "optionDisplay": "TEXT",
+            "stemAudio": false,
+            "optionAudio": false
+        }
+    }
+]

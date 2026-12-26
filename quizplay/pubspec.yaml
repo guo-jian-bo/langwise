@@ -1,0 +1,131 @@
+publish_to: none
+name: quiz_play
+description: "A new Flutter project."
+version: 1.3.9
+homepage: des
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: 5.9.2
+  # web socket
+  web_socket_channel: 3.0.3
+  # UI适配
+  flutter_screenutil: 5.9.3
+  # 交错动画
+  flutter_staggered_animations: 1.1.1
+  collection: 1.19.1
+  # 路径操作库: 连接、拆分、标准化
+  path: 1.9.1
+  # 文件路径
+  path_provider: 2.1.5
+  # 文字自适应
+  auto_size_text: 3.0.0
+  # 监听流
+  rxdart: 0.28.0
+  # 常用工具(日期，正则，倒计时，时间轴)
+  common_utils: 2.1.0
+  # 权限检查
+  permission_handler: 12.0.3
+  # 解析xml
+  xml: 7.0.1
+  # 将svg路径转换为Path
+  svg_path_parser: 1.1.2
+  # 单事件
+  single_touch_gesture: 1.0.1
+  # 点赞动画（icon炸开动画）
+  like_button: 2.1.0
+  # 虚线边框
+  dotted_border: 2.1.0
+  # 切换卡牌堆动画
+  flutter_cool_card_swiper: 0.0.4
+  # 爆炸动画
+  flutter_confetti: 0.5.1
+  # 加密
+  crypto: 3.0.7
+  # lottie 动画
+  lottie: 3.3.3
+  bot_toast: ^4.1.3
+  pinput: 6.0.2
+  record: 6.2.1
+
+  audio_player_ex:
+    git:
+      url: 'git@git.timelywise.cn:app/lib/audio_player_ex.git'
+      ref: '0.0.6'
+      # ref: 'feature'
+  lib_common:
+    git:
+      url: 'git@git.timelywise.cn:app/lib/common.git'
+      ref: '0.0.3'
+  ui_essentials:
+    git:
+      url: 'git@git.timelywise.cn:app/lib/ui_essentials.git'
+      ref: '0.0.1'
+  eval:
+    git:
+      url: 'git@git.timelywise.cn:app/lib/eval.git'
+      ref: '0.0.2'
+  permissions_macos_plugin:
+    git:
+      url: 'git@git.timelywise.cn:app/lib/permissions_macos_plugin.git'
+      ref: '0.0.1'
+  video_player:
+    git:
+      url: 'git@git.timelywise.cn:app/lib/video_player.git'
+      # ref: 'future'
+      ref: '0.1.1'
+  switch_keyboard_plugin:
+    git:
+      url: 'git@git.timelywise.cn:app/lib/switch_keyboard_plugin.git'
+      ref: '0.0.1'
+  resource_cache_package:
+    git:
+      url: 'git@git.timelywise.cn:app/lib/resource_cache_package.git'
+      ref: '0.0.9'
+  flutter_svg: 2.3.0
+
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+  # To add assets to your package, add an assets section, like this:
+  assets:
+    - assets/images/
+    - assets/audios/
+    - assets/letter_svg/
+    - assets/lottie/
+    - assets/rive/
+
+# To add custom fonts to your package, add a fonts section here,
+# in this "flutter" section. Each entry in this list should have a
+# "family" key with the font family name, and a "fonts" key with a
+# list giving the asset and other descriptors for the font. For
+# example:
+# fonts:
+#   - family: Schyler
+#     fonts:
+#       - asset: fonts/Schyler-Regular.ttf
+#       - asset: fonts/Schyler-Italic.ttf
+#         style: italic
+#   - family: Trajan Pro
+#     fonts:
+#       - asset: fonts/TrajanPro.ttf
+#       - asset: fonts/TrajanPro_Bold.ttf
+#         weight: 700
+#
+# For details regarding fonts in packages, see
+# https://flutter.dev/custom-fonts/#from-packages

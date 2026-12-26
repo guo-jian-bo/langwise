@@ -1,0 +1,184 @@
+flutter: [PREVIEW-STALL][A] video finished callback {"reason":"completed","phase":"video","playStatus":true,"progress":14,"sequenceVersion":16}
+flutter: [PREVIEW-STALL][D] schedule phase transition {"delayMs":500,"sequenceVersion":16,"currentSequenceVersion":16,"phase":"waitingAfterVideo","progress":14}
+flutter: [PREVIEW-STALL][D] phase transition timer fired {"sequenceVersion":16,"currentSequenceVersion":16,"phase":"waitingAfterVideo","progress":14,"playStatus":true,"isClosed":false}
+flutter: [PREVIEW-STALL][C] start audio phase {"content":"body","progress":14,"sequenceVersion":16,"currentSequenceVersion":16,"playStatus":true}
+flutter: [PREVIEW-STALL][E] newAudioPlayer enter {"content":"body","progress":14,"sequenceVersion":16,"autoSequence":true,"phase":"waitingAfterVideo","playStatus":true}
+flutter: [PREVIEW-STALL][A] video finished callback {"reason":"stopped","phase":"waitingAfterVideo","playStatus":true,"progress":14,"sequenceVersion":16}
+flutter: cs-position = 0:00:00.000000
+flutter: [PREVIEW-STALL][E] audio prepared {"content":"body","progress":14,"sequenceVersion":16,"durationMs":1340,"playSpeed":1.0}
+flutter: cs-position = 0:00:00.000000
+flutter: [PREVIEW-STALL][E] audio resumed {"content":"body","progress":14,"sequenceVersion":16,"phase":"audio"}
+flutter: [PREVIEW-STALL][B] audio complete stream fired {"state":false,"isPlaying":true,"phase":"audio","playStatus":true,"progress":14,"sequenceVersion":16,"currentPlayNum":0}
+flutter: cs-position = 0:00:00.000000
+flutter: cs-position = 0:00:00.000000
+flutter: cs-position = 0:00:00.000000
+flutter: cs-position = 0:00:00.000000
+flutter: cs-position = 0:00:00.000000
+flutter: cs-position = 0:00:00.000000
+flutter: cs-position = 0:00:00.000000
+flutter: cs-position = 0:00:00.000000
+flutter: cs-position = 0:00:00.013000
+flutter: cs-position = 0:00:00.030000
+flutter: cs-position = 0:00:00.046000
+flutter: cs-position = 0:00:00.063000
+flutter: cs-position = 0:00:00.080000
+flutter: cs-position = 0:00:00.096000
+flutter: cs-position = 0:00:00.113000
+flutter: cs-position = 0:00:00.130000
+flutter: cs-position = 0:00:00.148000
+flutter: cs-position = 0:00:00.165000
+flutter: cs-position = 0:00:00.182000
+flutter: cs-position = 0:00:00.199000
+flutter: cs-position = 0:00:00.215000
+flutter: cs-position = 0:00:00.233000
+flutter: cs-position = 0:00:00.249000
+flutter: cs-position = 0:00:00.267000
+flutter: cs-position = 0:00:00.281000
+flutter: cs-position = 0:00:00.299000
+flutter: cs-position = 0:00:00.316000
+flutter: cs-position = 0:00:00.333000
+flutter: cs-position = 0:00:00.349000
+flutter: cs-position = 0:00:00.366000
+flutter: cs-position = 0:00:00.382000
+flutter: cs-position = 0:00:00.400000
+flutter: cs-position = 0:00:00.416000
+flutter: cs-position = 0:00:00.433000
+flutter: cs-position = 0:00:00.449000
+flutter: cs-position = 0:00:00.466000
+flutter: cs-position = 0:00:00.483000
+flutter: cs-position = 0:00:00.507000
+flutter: cs-position = 0:00:00.513000
+flutter: cs-position = 0:00:00.530000
+flutter: cs-position = 0:00:00.546000
+flutter: cs-position = 0:00:00.563000
+flutter: cs-position = 0:00:00.584000
+flutter: cs-position = 0:00:00.596000
+flutter: cs-position = 0:00:00.613000
+flutter: cs-position = 0:00:00.630000
+flutter: cs-position = 0:00:00.646000
+flutter: cs-position = 0:00:00.663000
+flutter: cs-position = 0:00:00.680000
+flutter: cs-position = 0:00:00.696000
+flutter: cs-position = 0:00:00.713000
+flutter: cs-position = 0:00:00.730000
+flutter: cs-position = 0:00:00.746000
+flutter: cs-position = 0:00:00.763000
+flutter: cs-position = 0:00:00.781000
+flutter: cs-position = 0:00:00.799000
+flutter: cs-position = 0:00:00.814000
+flutter: cs-position = 0:00:00.832000
+flutter: cs-position = 0:00:00.848000
+flutter: cs-position = 0:00:00.867000
+flutter: cs-position = 0:00:00.881000
+flutter: cs-position = 0:00:00.899000
+flutter: cs-position = 0:00:00.916000
+flutter: cs-position = 0:00:00.932000
+flutter: cs-position = 0:00:00.951000
+flutter: cs-position = 0:00:00.966000
+flutter: cs-position = 0:00:00.982000
+flutter: cs-position = 0:00:00.999000
+flutter: cs-position = 0:00:01.016000
+flutter: cs-position = 0:00:01.032000
+flutter: cs-position = 0:00:01.049000
+flutter: cs-position = 0:00:01.066000
+flutter: cs-position = 0:00:01.083000
+flutter: cs-position = 0:00:01.100000
+flutter: cs-position = 0:00:01.115000
+flutter: cs-position = 0:00:01.133000
+flutter: cs-position = 0:00:01.149000
+flutter: cs-position = 0:00:01.167000
+flutter: cs-position = 0:00:01.184000
+flutter: cs-position = 0:00:01.199000
+flutter: cs-position = 0:00:01.216000
+flutter: cs-position = 0:00:01.234000
+flutter: cs-position = 0:00:01.250000
+flutter: cs-position = 0:00:01.267000
+flutter: cs-position = 0:00:01.282000
+flutter: cs-position = 0:00:01.300000
+flutter: cs-position = 0:00:01.315000
+flutter: cs-position = 0:00:01.333000
+flutter: cs-position = 0:00:01.344000
+flutter: cs-position = 0:00:01.344000
+flutter: cs-position = 0:00:01.344000
+flutter: cs-completed = true
+flutter: cs-position = 0:00:01.344000
+flutter: cs-duration = 0:00:01.344000
+flutter: cs-position = 0:00:00.000000
+flutter: [PREVIEW-STALL][B] audio complete stream fired {"state":true,"isPlaying":false,"phase":"audio","playStatus":true,"progress":14,"sequenceVersion":16,"currentPlayNum":0}
+flutter: [PREVIEW-STALL][E] handle audio playback completed {"progress":14,"sequenceVersion":16,"currentPlayNum":0,"playNum":1,"playMode":"list"}
+flutter: [PREVIEW-STALL][D] schedule phase transition {"delayMs":500,"sequenceVersion":16,"currentSequenceVersion":16,"phase":"waitingAfterAudio","progress":14}
+flutter: [PREVIEW-STALL][D] phase transition timer fired {"sequenceVersion":16,"currentSequenceVersion":16,"phase":"waitingAfterAudio","progress":14,"playStatus":true,"isClosed":false}
+flutter: 下一个被点击=====false
+flutter: [PREVIEW-STALL][C] restart current knowledge sequence {"content":"poor","progress":15,"sequenceVersion":17,"playStatus":true,"hasVideo":false}
+flutter: [PREVIEW-STALL][A] video finished callback {"reason":"stopped","phase":"idle","playStatus":true,"progress":15,"sequenceVersion":17}
+flutter: [PREVIEW-STALL][C] start audio phase {"content":"poor","progress":15,"sequenceVersion":17,"currentSequenceVersion":17,"playStatus":true}
+flutter: [PREVIEW-STALL][E] newAudioPlayer enter {"content":"poor","progress":15,"sequenceVersion":17,"autoSequence":true,"phase":"idle","playStatus":true}
+flutter: [PREVIEW-STALL][A] video finished callback {"reason":"stopped","phase":"idle","playStatus":true,"progress":15,"sequenceVersion":17}
+flutter: cs-position = 0:00:00.000000
+flutter: [PREVIEW-STALL][E] audio prepared {"content":"poor","progress":15,"sequenceVersion":17,"durationMs":1270,"playSpeed":1.0}
+flutter: cs-position = 0:00:00.000000
+flutter: [PREVIEW-STALL][E] audio resumed {"content":"poor","progress":15,"sequenceVersion":17,"phase":"audio"}
+flutter: [PREVIEW-STALL][B] audio complete stream fired {"state":false,"isPlaying":true,"phase":"audio","playStatus":true,"progress":15,"sequenceVersion":17,"currentPlayNum":0}
+flutter: cs-position = 0:00:00.000000
+flutter: cs-position = 0:00:00.000000
+flutter: cs-position = 0:00:00.000000
+flutter: cs-position = 0:00:00.000000
+flutter: cs-position = 0:00:00.000000
+flutter: cs-position = 0:00:00.000000
+flutter: cs-position = 0:00:00.000000
+flutter: cs-position = 0:00:00.007000
+flutter: cs-position = 0:00:00.024000
+flutter: cs-position = 0:00:00.041000
+flutter: cs-position = 0:00:00.057000
+flutter: cs-position = 0:00:00.074000
+flutter: cs-position = 0:00:00.091000
+flutter: cs-position = 0:00:00.108000
+flutter: cs-position = 0:00:00.124000
+flutter: cs-position = 0:00:00.141000
+flutter: cs-position = 0:00:00.158000
+flutter: cs-position = 0:00:00.177000
+flutter: cs-position = 0:00:00.192000
+flutter: cs-position = 0:00:00.209000
+flutter: cs-position = 0:00:00.226000
+flutter: cs-position = 0:00:00.247000
+flutter: cs-position = 0:00:00.258000
+flutter: cs-position = 0:00:00.276000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000
+flutter: cs-position = 0:00:00.910000

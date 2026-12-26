@@ -1,0 +1,5 @@
+enum ANSWERSTATE {
+  NOANSWER,
+  RIGHT,
+  WRONG,
+}

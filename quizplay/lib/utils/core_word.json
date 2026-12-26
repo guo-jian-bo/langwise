@@ -1,0 +1,525 @@
+{
+  "code": 200,
+  "data": {
+    "list": [
+      {
+        "wordId": 70,
+        "word": "basket",
+        "definitionId": 72,
+        "definition": "篮；筐",
+        "coverUrl": "http://img.timelywise.cn/knowledge/en/definition/jJykUkAnM0HOfEV6KZpZyelPi1ngHeFF5LxwJwOdhT6v4Ew1.jpg?auth_key=1735212088-l5z60rz94txw-0-648de20f2e11eb0ec74d071f4b675b14",
+        "cefrCode": "B1",
+        "cefrColour": "#FAB041",
+        "resourceInfos": [
+          {
+            "type": "VIDEO",
+            "url": "http://video.timelywise.cn/knowledge/media/480/W5IkDHnd6H54xyHvABYtxorj2NKG0IHR8tkfkEoljwgATonE.mp4?auth_key=1735212088-6hu91bdlg3lj-0-133c1c1e745795743b45f4e4201f5954",
+            "audioUrl": "http://track.timelywise.cn/knowledge/en/pron/JRS6D5VCfffFcDcyFFhY50g6X3nHD5jUTXDihMebvYLUE3om.mp3?auth_key=1735212088-2cmsawv9qr1b-0-a0e3de6ce940a4c83f841cedcb8d6991",
+            "frameUrl": "http://openpic.timelywise.cn/knowledge/media/cover/i3lmgLdgR4qfIDXa6GAnKMOrFAzcFBxWyAHZ2To3JrVlHSt0.jpeg"
+          },
+          {
+            "type": "VIDEO",
+            "url": "http://video.timelywise.cn/knowledge/media/480/QgeesRHrHcBywDij0mkcqy2wNA7lFPusNNIhMcWbuRfqJGdD.mp4?auth_key=1735212088-rb7w6jadyqug-0-70b68e8313005c8044aebb5e3c425368",
+            "audioUrl": "http://track.timelywise.cn/knowledge/en/definition/U6rm2YoAJOhq7CHhc5pucB5PKRCqWcOjmHE2m4NfvsyKIRWo.mp3?auth_key=1735212088-5w88pvm4fsp1-0-a60e87a32a3c652a46831e12d306c6a2",
+            "frameUrl": "http://openpic.timelywise.cn/knowledge/media/cover/T0stGz1RwOw941WkYHhrqo6JERDZp7o5W2IcWWIVxUG9u85L.jpeg"
+          }
+        ],
+        "sounds": [
+          {
+            "title": "美",
+            "code": "us",
+            "voiceUrl": "https://kiddictvoice.youdao.com/kidvoice?salt=37551e64-19d5-4e7c-8ac5-a5dbba45aec2&curtime=1678447157&sign=4d1e7bff72917a94cca139f6333e4b80d8606cdb6d404f00064921dea19b04a7&lang=us&q=basket&signType=v2&appKey=0ddac560ebfab015",
+            "phonetic": "ˈbæskɪt"
+          }
+        ],
+        "definitions": [
+          {
+            "pos": "n.",
+            "enDefinition": "篮；筐",
+            "enDefinitionId": 72,
+            "questionStatus": 1,
+            "cefrCode": "B1",
+            "cefrColour": "#FAB041"
+          }
+        ],
+        "derivatives": [
+          {
+            "word": "basketry",
+            "meanings": [
+              {
+                "pos": "n.",
+                "meaning": " 篮子编织技艺；篮筐"
+              }
+            ]
+          }
+        ],
+        "phrases": [
+          {
+            "phrase": "picnic basket",
+            "meanings": [
+              "野餐篮"
+            ]
+          },
+          {
+            "phrase": "fruit basket",
+            "meanings": [
+              "果篮，水果篮"
+            ]
+          },
+          {
+            "phrase": "bamboo basket",
+            "meanings": [
+              "竹篮；竹篓"
+            ]
+          },
+          {
+            "phrase": "shopping basket",
+            "meanings": [
+              "购物篮；提篮"
+            ]
+          },
+          {
+            "phrase": "basket case",
+            "meanings": [
+              "四肢不全的人；完全伤残者；完全没有希望的人"
+            ]
+          },
+          {
+            "phrase": "hanging basket",
+            "meanings": [
+              "挂篮；吊篮"
+            ]
+          },
+          {
+            "phrase": "a basket of currencies",
+            "meanings": [
+              "[经]笼统货币；一篮子货币"
+            ]
+          },
+          {
+            "phrase": "laundry basket",
+            "meanings": [
+              "洗衣篮"
+            ]
+          },
+          {
+            "phrase": "wastepaper basket",
+            "meanings": [
+              "废纸篓"
+            ]
+          },
+          {
+            "phrase": "rattan basket",
+            "meanings": [
+              "藤篮"
+            ]
+          },
+          {
+            "phrase": "bread basket",
+            "meanings": [
+              "产粮区；面包篮；谷物产品"
+            ]
+          }
+        ],
+        "relates": [
+          {
+            "word": "axe",
+            "meanings": [
+              {
+                "pos": null,
+                "meaning": "斧；斧子"
+              }
+            ]
+          },
+          {
+            "word": "balance",
+            "meanings": [
+              {
+                "pos": null,
+                "meaning": "天平；秤平衡能力平衡；均衡使保持平衡；放稳保持平衡；立稳"
+              }
+            ]
+          },
+          {
+            "word": "bandage",
+            "meanings": [
+              {
+                "pos": null,
+                "meaning": "绷带用绷带包扎"
+              }
+            ]
+          },
+          {
+            "word": "banner",
+            "meanings": [
+              {
+                "pos": null,
+                "meaning": "横幅"
+              }
+            ]
+          },
+          {
+            "word": "barrel",
+            "meanings": [
+              {
+                "pos": null,
+                "meaning": "桶一桶（的量）枪管"
+              }
+            ]
+          },
+          {
+            "word": "battery",
+            "meanings": [
+              {
+                "pos": null,
+                "meaning": "电池；蓄电池"
+              }
+            ]
+          },
+          {
+            "word": "bin",
+            "meanings": [
+              {
+                "pos": null,
+                "meaning": "垃圾桶；垃圾箱箱子；容器"
+              }
+            ]
+          },
+          {
+            "word": "blade",
+            "meanings": [
+              {
+                "pos": null,
+                "meaning": "（刀或剑的）刃，锋（草的）叶片"
+              }
+            ]
+          },
+          {
+            "word": "board",
+            "meanings": [
+              {
+                "pos": null,
+                "meaning": "布告牌；木板；黑板董事会；理事会上，登上（火车、轮船、飞机等）"
+              }
+            ]
+          },
+          {
+            "word": "bolt",
+            "meanings": [
+              {
+                "pos": null,
+                "meaning": "插销；门闩螺栓用插销闩上（尤指因受到惊吓而）奔跑，逃跑"
+              }
+            ]
+          }
+        ],
+        "spell": [
+          {
+            "phonetic": "b",
+            "sound": "https://kiddictvoice.youdao.com/kidvoice?salt=0ec4bb91-d14b-4b6e-9a86-0f7e78ddb643&curtime=1678447157&sign=dbc0cd8eddadbc7cddb36d9699a8508583f01401c2e8242575202d7a3720be20&q=b&signType=v2&appKey=0ddac560ebfab015",
+            "position": [
+              "0.0"
+            ]
+          },
+          {
+            "phonetic": "ɑː",
+            "sound": "https://kiddictvoice.youdao.com/kidvoice?salt=12b813be-ff85-47ea-b9ef-0dcc5be77d38&curtime=1678447157&sign=8114771dd24fa039f584c3d22ec707ab161eaf5b2d66229b7d175f47bcb1efd8&q=ɑː&signType=v2&appKey=0ddac560ebfab015",
+            "position": [
+              "1.0"
+            ]
+          },
+          {
+            "phonetic": "sk",
+            "sound": "https://kiddictvoice.youdao.com/kidvoice?salt=a315ef3d-52eb-4f5a-86b2-364990a4523b&curtime=1678447157&sign=978f0204883eb37a9baac0e664f411e9007fcebc2bbfe7289d4a59277d605587&q=sk_front&signType=v2&appKey=0ddac560ebfab015",
+            "position": [
+              "2.0",
+              "3.0"
+            ]
+          },
+          {
+            "phonetic": "ɪ",
+            "sound": "https://kiddictvoice.youdao.com/kidvoice?salt=e8432986-ddb5-4680-a093-2a647842ef14&curtime=1678447157&sign=4ed56f83c55c2afcfd518a091fcab138ef57635b287a15c15d6249bbc28f157f&q=ɪ&signType=v2&appKey=0ddac560ebfab015",
+            "position": [
+              "4.0"
+            ]
+          },
+          {
+            "phonetic": "t",
+            "sound": "https://kiddictvoice.youdao.com/kidvoice?salt=433cfa17-90fa-41e5-b178-04a49792fcaa&curtime=1678447157&sign=646e0026fb36fc7dc48ccfd5f8a618620f53d81979356c920a46fbcc6a050082&q=t&signType=v2&appKey=0ddac560ebfab015",
+            "position": [
+              "5.0"
+            ]
+          }
+        ],
+        "modules": [
+          {
+            "code": "pron",
+            "name": "口语输出",
+            "iconUrl": "http://openpic.timelywise.cn/knowledge/en/word/pron.png",
+            "must": true,
+            "status": "UNLEARNED"
+          },
+          {
+            "code": "spelling",
+            "name": "自然拼读",
+            "iconUrl": "http://openpic.timelywise.cn/knowledge/en/word/spelling.png",
+            "must": false,
+            "status": "UNLEARNED"
+          },
+          {
+            "code": "test",
+            "name": "多维练习",
+            "iconUrl": "http://openpic.timelywise.cn/knowledge/en/word/test.png",
+            "must": false,
+            "status": "UNLEARNED"
+          }
+        ],
+        "status": "UNLEARNED"
+      },
+      {
+        "wordId": 257,
+        "word": "drop",
+        "definitionId": 261,
+        "definition": "掉落；让（某物）落下；使落下；投下",
+        "coverUrl": "http://img.timelywise.cn/knowledge/en/definition/E4ftcW1HpBnwo3y63XzGGo821WEj76yfI7XumLZdFJx2zCg4.jpg?auth_key=1735212088-gwjgmqdfrj1z-0-a4418dc8425d41e004f4a542873cf6e5",
+        "cefrCode": "A2",
+        "cefrColour": "#9D1F62",
+        "resourceInfos": null,
+        "sounds": [
+          {
+            "title": "美",
+            "code": "us",
+            "voiceUrl": "https://kiddictvoice.youdao.com/kidvoice?salt=744ae77b-0c00-4b8e-a8e8-b09f39acdac1&curtime=1678524064&sign=75ca3dc6edcc769d5d21da6597520cf631c6455062ca0c0f38bc92b82ea3bf01&lang=us&q=drop&signType=v2&appKey=0ddac560ebfab015",
+            "phonetic": "drɑːp"
+          }
+        ],
+        "definitions": [
+          {
+            "pos": "v.",
+            "enDefinition": "掉落；让（某物）落下；使落下；投下",
+            "enDefinitionId": 261,
+            "questionStatus": 1,
+            "cefrCode": "A2",
+            "cefrColour": "#9D1F62"
+          },
+          {
+            "pos": "n.",
+            "enDefinition": "（一）滴；水珠",
+            "enDefinitionId": 9862,
+            "questionStatus": 1,
+            "cefrCode": "A2",
+            "cefrColour": "#9D1F62"
+          }
+        ],
+        "derivatives": [
+          {
+            "word": "dropping",
+            "meanings": [
+              {
+                "pos": "n.",
+                "meaning": " 落下；空投；滴下物"
+              },
+              {
+                "pos": "v.",
+                "meaning": " 落下；退出（drop 的现在分词形式）；滴入；随口漏出"
+              }
+            ]
+          },
+          {
+            "word": "dropper",
+            "meanings": [
+              {
+                "pos": "n.",
+                "meaning": " 滴管；使滴下的东西；点滴器"
+              }
+            ]
+          },
+          {
+            "word": "dropped",
+            "meanings": [
+              {
+                "pos": "adj.",
+                "meaning": " 抛踢球得分的"
+              },
+              {
+                "pos": "v.",
+                "meaning": " 下降，减少；掉下，滴下（drop的过去式和过去分词形式）"
+              }
+            ]
+          }
+        ],
+        "phrases": [
+          {
+            "phrase": "drop in",
+            "meanings": [
+              "顺便走访"
+            ]
+          },
+          {
+            "phrase": "a drop of something",
+            "meanings": [
+              "一口酒；一杯酒"
+            ]
+          },
+          {
+            "phrase": "pressure drop",
+            "meanings": [
+              "压力下降，压强下降"
+            ]
+          },
+          {
+            "phrase": "a drop of",
+            "meanings": [
+              "一滴……"
+            ]
+          },
+          {
+            "phrase": "at the drop of",
+            "meanings": [
+              "一看到……(就……)，一听到……(就……)"
+            ]
+          },
+          {
+            "phrase": "drop by",
+            "meanings": [
+              "顺便拜访"
+            ]
+          },
+          {
+            "phrase": "drop out",
+            "meanings": [
+              "退出；退学；脱离"
+            ]
+          },
+          {
+            "phrase": "drop by drop",
+            "meanings": [
+              "一滴一滴地"
+            ]
+          },
+          {
+            "phrase": "temperature drop",
+            "meanings": [
+              "温差"
+            ]
+          },
+          {
+            "phrase": "drop down",
+            "meanings": [
+              "落下；顺着向下移动"
+            ]
+          },
+          {
+            "phrase": "drag and drop",
+            "meanings": [
+              "拖放"
+            ]
+          },
+          {
+            "phrase": "drop off",
+            "meanings": [
+              "减少；让……下车；睡着"
+            ]
+          },
+          {
+            "phrase": "voltage drop",
+            "meanings": [
+              "电压降落"
+            ]
+          },
+          {
+            "phrase": "a drop of water",
+            "meanings": [
+              "一滴水"
+            ]
+          },
+          {
+            "phrase": "drop on",
+            "meanings": [
+              "[口]训斥；[口]偶然发现；[口]突然访问；使某人感到吃惊"
+            ]
+          },
+          {
+            "phrase": "sharp drop",
+            "meanings": [
+              "暴跌"
+            ]
+          },
+          {
+            "phrase": "drop out of",
+            "meanings": [
+              "退学，失学；从……当中退出"
+            ]
+          },
+          {
+            "phrase": "drop from",
+            "meanings": [
+              "从……落下；从……除去"
+            ]
+          },
+          {
+            "phrase": "drop into",
+            "meanings": [
+              "不知不觉变得；顺便进入；偶然进入"
+            ]
+          },
+          {
+            "phrase": "to the last drop",
+            "meanings": [
+              "一滴不留"
+            ]
+          }
+        ],
+        "relates": null,
+        "spell": [
+          {
+            "phonetic": "dr",
+            "sound": "https://kiddictvoice.youdao.com/kidvoice?salt=3f144186-894c-408e-9164-621167ea15d3&curtime=1678524064&sign=faa82a1d424f54d8f74d3f291f7cf3c3930bc223444211d3ca7699e55217f28b&q=dr&signType=v2&appKey=0ddac560ebfab015",
+            "position": [
+              "0.0",
+              "1.0"
+            ]
+          },
+          {
+            "phonetic": "ɒ",
+            "sound": "https://kiddictvoice.youdao.com/kidvoice?salt=1c1f8ddc-994d-406a-8739-e3dd44930bac&curtime=1678524064&sign=f2e4108965175608cd410c433aae94a96b90c55768d0be1f2a46e5f1938c28f0&q=ɒ&signType=v2&appKey=0ddac560ebfab015",
+            "position": [
+              "2.0"
+            ]
+          },
+          {
+            "phonetic": "p",
+            "sound": "https://kiddictvoice.youdao.com/kidvoice?salt=7511bfc4-912e-461e-ae2e-7746b84d0cc7&curtime=1678524064&sign=81cf36c8085dd7612191fee148641ceb497d1944dba13fd9ddd5a9dd824fc49d&q=p&signType=v2&appKey=0ddac560ebfab015",
+            "position": [
+              "3.0"
+            ]
+          }
+        ],
+        "modules": [
+          {
+            "code": "pron",
+            "name": "口语输出",
+            "iconUrl": "http://openpic.timelywise.cn/knowledge/en/word/pron.png",
+            "must": true,
+            "status": "UNLEARNED"
+          },
+          {
+            "code": "spelling",
+            "name": "自然拼读",
+            "iconUrl": "http://openpic.timelywise.cn/knowledge/en/word/spelling.png",
+            "must": false,
+            "status": "UNLEARNED"
+          },
+          {
+            "code": "test",
+            "name": "多维练习",
+            "iconUrl": "http://openpic.timelywise.cn/knowledge/en/word/test.png",
+            "must": false,
+            "status": "UNLEARNED"
+          }
+        ],
+        "status": "UNLEARNED"
+      }
+    ]
+  }
+}
