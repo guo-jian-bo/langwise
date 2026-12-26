@@ -1,7 +1,6 @@
 import 'dart:async';
 import 'dart:convert';
 
-import 'package:fieldlens_mqtt/fieldlens_mqtt.dart';
 import 'package:flutter/foundation.dart';
 import 'package:lib_common/common.dart';
 import 'package:mqtt5_client/mqtt5_client.dart';
@@ -315,9 +314,6 @@ class Mqtt5ClientUtils {
     _updatesSubscription?.cancel();
     final MqttServerClient? client = _client;
     if (client == null) return;
-    String buildType = StorageUtil().getString(STORAGE_HTTP_ENV_KEY);
-    if (buildType.isEmpty) buildType = HttpEnvKey.pro;
-    final bool shouldCaptureFieldLensMqtt = !kDebugMode && buildType != HttpEnvKey.pro;
 
     _updatesSubscription = client.updates.listen((List<MqttReceivedMessage<MqttMessage>> messages) {
       if (messages.isEmpty) return;
@@ -333,10 +329,6 @@ class Mqtt5ClientUtils {
 
         String? topic = publishMessage.variableHeader?.topicName;
         debugPrint('[MQTT] 收到消息原文: retain: $isRetained topicName: ${topic ?? ''} payload: $payload');
-        if (shouldCaptureFieldLensMqtt && topic != null && topic.isNotEmpty) {
-          // fieldlens 仅旁路记录 MQTT 消息，不影响原有业务分发。
-          FieldLensMqtt.captureMessage(topic: topic, payload: payload);
-        }
 
         // if(isRetained) return; // Retained 消息不处理
 
@@ -344,9 +336,6 @@ class Mqtt5ClientUtils {
           final Uint8Buffer emptyPayload = Uint8Buffer();
           int messageId = client.publishMessage(topic, MqttQos.atMostOnce, emptyPayload, retain: true);
           debugPrint('[MQTT] 清除 Retained 消息: $topic $messageId');
-          if (shouldCaptureFieldLensMqtt) {
-            FieldLensMqtt.capturePublish(topic: topic, payload: '', label: '[清除 Retain] $topic');
-          }
         }
 
         if (json is! Map) {

@@ -1,0 +1,25 @@
+name: wise_http
+description: "wise_http"
+version: 0.0.3
+homepage: https://git.timelywise.cn/app/lib/wise_http
+publish_to: none
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.10.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: 5.9.2
+  dio_cache_interceptor: ^4.0.6
+  # dio 错误重试
+  dio_smart_retry: ^7.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

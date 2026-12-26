@@ -7,7 +7,6 @@ list(APPEND FLUTTER_PLUGIN_LIST
   audioplayers_windows
   camera_windows
   desktop_drop
-  desktop_multi_window
   ffmpeg_kit_flutter_new
   file_saver
   file_selector_windows

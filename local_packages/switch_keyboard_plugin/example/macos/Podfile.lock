@@ -1,0 +1,22 @@
+PODS:
+  - FlutterMacOS (1.0.0)
+  - switch_keyboard_plugin (0.0.1):
+    - FlutterMacOS
+
+DEPENDENCIES:
+  - FlutterMacOS (from `Flutter/ephemeral`)
+  - switch_keyboard_plugin (from `Flutter/ephemeral/.symlinks/plugins/switch_keyboard_plugin/macos`)
+
+EXTERNAL SOURCES:
+  FlutterMacOS:
+    :path: Flutter/ephemeral
+  switch_keyboard_plugin:
+    :path: Flutter/ephemeral/.symlinks/plugins/switch_keyboard_plugin/macos
+
+SPEC CHECKSUMS:
+  FlutterMacOS: 8f6f14fa908a6fb3fba0cd85dbd81ec4b251fb24
+  switch_keyboard_plugin: 7d313e8b65df5927f5f5b145750ed61fae463b85
+
+PODFILE CHECKSUM: 236401fc2c932af29a9fcf0e97baeeb2d750d367
+
+COCOAPODS: 1.16.2

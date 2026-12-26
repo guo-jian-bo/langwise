@@ -5,8 +5,6 @@ import 'dart:ui';
 import 'package:audio_service/audio_service.dart';
 import 'package:audio_session/audio_session.dart';
 import 'package:bot_toast/bot_toast.dart';
-import 'package:fieldlens/fieldlens.dart';
-import 'package:fieldlens_dio/fieldlens_dio.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -82,10 +80,6 @@ void main() async {
         final Widget rootApp = _buildRootApp(
           languageTranslations: languageTranslations,
         );
-        if (_shouldEnableFieldLens()) {
-          await FieldLensDesktopBootstrap.run(mainApp: rootApp);
-          return;
-        }
         runApp(rootApp);
       }
     },
@@ -102,27 +96,18 @@ void main() async {
   );
 }
 
-/// 构建应用根节点，非正式环境才挂载 FieldLens 调试能力。
+/// 构建应用根节点。
 Widget _buildRootApp({
   required LanguageTranslations languageTranslations,
   NavigatorObserver? navigatorObserver,
 }) {
   String buildType = StorageUtil().getString(STORAGE_HTTP_ENV_KEY);
-  final Widget app = MyApp(
+  return MyApp(
     isLogin: UserStore.to.isLogin,
     buildType: buildType,
     languageTranslations: languageTranslations,
     navigatorObserver: navigatorObserver,
   );
-  if (!_shouldEnableFieldLens()) return app;
-  return FieldLens(child: app);
-}
-
-/// `pro` 环境隐藏 FieldLens，避免生产环境暴露调试入口。
-bool _shouldEnableFieldLens() {
-  String buildType = StorageUtil().getString(STORAGE_HTTP_ENV_KEY);
-  // return buildType != HttpEnvKey.pro && !kDebugMode;
-  return buildType != HttpEnvKey.pro;
 }
 
 /// 初始化桌面端窗口
@@ -191,9 +176,6 @@ Future<void> initHttp() async {
     DioInterceptorUtils.addInterceptor(RequestsInterceptor());
     DioInterceptorUtils.addInterceptor(RetryCurrentInterceptor());
     DioInterceptorUtils.addInterceptor(CacheInterceptor());
-    if (_shouldEnableFieldLens()) {
-      DioInterceptorUtils.addInterceptor(FieldLensDioInterceptor());
-    }
     _logHttpInit("HTTP环境初始化完成");
 
     DioInterceptorUtils.addInterceptor(LogInterceptor(

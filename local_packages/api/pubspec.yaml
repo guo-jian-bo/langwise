@@ -1,0 +1,29 @@
+name: api
+description: "api"
+version: 0.0.2
+homepage: https://git.timelywise.cn/app/lib/api
+publish_to: none
+
+environment:
+  sdk: ^3.5.3
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  lib_common:
+    git:
+      url: 'git@git.timelywise.cn:app/lib/common.git'
+      ref: '0.0.3'
+  wise_http:
+    git:
+      url: 'git@git.timelywise.cn:app/lib/wise_http.git'
+      ref: '0.0.2'
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

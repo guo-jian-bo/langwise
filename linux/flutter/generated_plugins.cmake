@@ -6,7 +6,6 @@ list(APPEND FLUTTER_PLUGIN_LIST
   app_links_linux
   audioplayers_linux
   desktop_drop
-  desktop_multi_window
   ffmpeg_kit_flutter_new
   file_saver
   file_selector_linux

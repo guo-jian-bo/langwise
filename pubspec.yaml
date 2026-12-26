@@ -200,40 +200,22 @@ dependencies:
   tutorial_coach_mark: ^1.3.3
 
   lib_common:
-    git:
-      url: 'git@git.timelywise.cn:app/lib/common.git'
-      ref: '0.0.3'
+    path: local_packages/lib_common
   ui_essentials:
-    git:
-      url: 'git@git.timelywise.cn:app/lib/ui_essentials.git'
-      ref: '0.0.1'
+    path: local_packages/ui_essentials
   login_module:
-    git:
-      url: 'git@git.timelywise.cn:app/lib/login.git'
-      ref: '0.0.5'
+    path: local_packages/login_module
   wise_http:
-    git:
-      url: "git@git.timelywise.cn:app/lib/wise_http.git"
-      ref: "0.0.3"
+    path: local_packages/wise_http
   api:
-    git:
-      url: 'git@git.timelywise.cn:app/lib/api.git'
-      ref: "0.0.2"
+    path: local_packages/api
   audio_player_ex:
-    git:
-      url: 'git@git.timelywise.cn:app/lib/audio_player_ex.git'
-      ref: '0.0.6'
+    path: local_packages/audio_player_ex
   quiz_play:
-    git:
-      url: 'git@git.timelywise.cn:app/lib/quizplay.git'
-      # ref: 'future'
-      ref: '1.3.9'
+    path: quizplay
 
   resource_cache_package:
-    git:
-      url: 'git@git.timelywise.cn:app/lib/resource_cache_package.git'
-      # ref: 'feature'
-      ref: '0.0.9'
+    path: local_packages/resource_cache_package
   data_table_2:
     path: ./plugins/data_table_2
   crop_your_image:
@@ -245,35 +227,12 @@ dependencies:
   camera_macos:
     path: ./plugins/camera_macos
   permissions_macos_plugin:
-    git:
-      url: 'git@git.timelywise.cn:app/lib/permissions_macos_plugin.git'
-      ref: '0.0.1'
+    path: local_packages/permissions_macos_plugin
   # 视频播放组件
   video_player:
-    git:
-      url: 'git@git.timelywise.cn:app/lib/video_player.git'
-      # ref: 'future'
-      ref: '0.1.1'
+    path: video_player
   wise_camera:
-    git:
-      url: 'git@git.timelywise.cn:app/lib/wise_camera.git'
-      ref: 'main'
-  
-  fieldlens:
-    git:
-      url: 'git@git.timelywise.cn:quality/tools/fieldlens.git'
-      path: 'packages/fieldlens'
-      ref: '1.1.1'
-  fieldlens_dio:
-    git:
-      url: 'git@git.timelywise.cn:quality/tools/fieldlens.git'
-      path: 'packages/fieldlens_dio'
-      ref: '1.1.1'
-  fieldlens_mqtt:
-    git:
-      url: 'git@git.timelywise.cn:quality/tools/fieldlens.git'
-      path: 'packages/fieldlens_mqtt'
-      ref: '1.1.1'
+    path: local_packages/wise_camera
 
   # 相机 https://pub-web.flutter-io.cn/packages/camera
   camera: ^0.12.0+1
@@ -284,12 +243,35 @@ dependency_overrides:
   http: ^1.0.0
   path: ^1.9.1
   web: ^1.0.0
-  
+
+  api:
+    path: local_packages/api
+  audio_player_ex:
+    path: local_packages/audio_player_ex
+  eval:
+    path: local_packages/eval
+  lib_common:
+    path: local_packages/lib_common
+  login_module:
+    path: local_packages/login_module
+  permissions_macos_plugin:
+    path: local_packages/permissions_macos_plugin
+  quiz_play:
+    path: quizplay
+  resource_cache_package:
+    path: local_packages/resource_cache_package
+  switch_keyboard_plugin:
+    path: local_packages/switch_keyboard_plugin
+  ui_essentials:
+    path: local_packages/ui_essentials
+  video_player:
+    path: video_player
+  wise_camera:
+    path: local_packages/wise_camera
   wise_http:
-    git:
-      url: "git@git.timelywise.cn:app/lib/wise_http.git"
-      ref: "0.0.3"
-      # ref: "wk_dio"
+    path: local_packages/wise_http
+  in_app_purchase_storekit:
+    path: local_packages/in_app_purchase_storekit
 
 dev_dependencies:
   integration_test:

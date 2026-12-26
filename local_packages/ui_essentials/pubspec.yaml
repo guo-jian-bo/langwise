@@ -1,0 +1,22 @@
+name: ui_essentials
+description: "ui_essentials"
+version: 0.0.1
+homepage: https://git.timelywise.cn/app/lib/ui_essentials
+publish_to: none
+
+environment:
+  sdk: ^3.5.3
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cached_network_image: ^3.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
